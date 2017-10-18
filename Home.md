@@ -3,6 +3,8 @@ Information about Remote Procedure Calls, mainly for people using [Pawn.RakNet](
 
 # Content
 
+* What is a Remote Procedure Call.
 * IDs.
 * Parameters.
+* RPC Types.
 * Usage information.

@@ -49,6 +49,11 @@
 * ### GangZoneStopFlash - ID: 85
 > **Parameters:** WORD wGangZoneID
 
+## Map Icons
+
+* ### RemovePlayerMapIcon - ID: 144
+> **Parameters:** BYTE bIconID
+
 ## Name Tags
 
 * ### ShowPlayerNameTag - ID: 80
@@ -78,6 +83,14 @@
 
 * ### CreatePickup - ID: 95
 > **Parameters:** DWORD dPickupID, DWORD dModelID, DWORD dSpawnType, float x, float y, float z
+
+## Spectate
+
+* ### SpectatePlayer - ID: 126
+> **Parameters:** WORD wPlayerID, byte bSpecCamType
+
+* ### SpectateVehicle - ID: 127
+> **Parameters:** WORD wVehicleID, byte bSpecCamType
 
 ## Stunt Bonus
 
@@ -119,9 +132,6 @@
 
 * ### SetVehicleNumberPlate - ID: 123
 > **Parameters:** WORD wVehicleID, BYTE PlateLength, char[] PlateText
-
-* ### SpectateVehicle - ID: 127
-> **Parameters:** WORD wVehicleID, byte bSpecCamType
 
 * ### SetVehicleHealth - ID: 147
 > **Parameters:** WORD wVehicleID, float Health

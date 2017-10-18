@@ -1,3 +1,3 @@
-### Main
+### RPC Information
 
-* [Home](https://github.com/Jelly23/RPC-List/wiki)
+* [Main page](https://github.com/Jelly23/RPC-List/wiki)

@@ -20,7 +20,7 @@
 * ### SetActorPos - ID: 176
 > **Parameters:** WORD wActorID, float x, float y, float z
 
-* ### SetActorFacingAngle - ID: 178
+* ### SetActorHealth - ID: 178
 > **Parameters:** WORD wActorID, float health
 
 ## Attached Objects
@@ -35,6 +35,20 @@
 * ### ChatBubble - ID: 59
 > **Parameters:** DWORD playerid, DWORD color, float drawDistance, DWORD expiretime, byte textLength, char text[]
 
+## Checkpoints
+
+* ### DisableCheckpoint - ID: 37
+> **Parameters:** There are no parameters, just send this RPC to the player you wish to disable the checkpoint.
+
+* ### SetRaceCheckpoint - ID: 38
+> **Parameters:** BYTE type, float X, float Y, float Z, float nextposX, float nextposY, float nextposZ, float radius
+
+* ### DisableRaceCheckpoint - ID: 39
+> **Parameters:** There are no parameters, just send this RPC to the player you wish to disable the checkpoint.
+
+* ### SetCheckpoint - ID: 107
+> **Parameters:** float x, float y, float z, float radius
+
 ## Gang Zones
 
 * ### AddGangZone - ID: 108
@@ -48,6 +62,16 @@
 
 * ### GangZoneStopFlash - ID: 85
 > **Parameters:** WORD wGangZoneID
+
+## Game Text
+
+* ### ShowGameText - ID: 73
+> **Parameters:** DWORD dStyle, DWORD dTime, DWORD dMessageLength, char Message[]
+
+## Gravity
+
+* ### SetGravity - ID: 146
+> **Parameters:** float gravity
 
 ## Map Icons
 
@@ -83,6 +107,136 @@
 
 * ### CreatePickup - ID: 95
 > **Parameters:** DWORD dPickupID, DWORD dModelID, DWORD dSpawnType, float x, float y, float z
+
+## Player
+
+* ### ApplyPlayerAnimation - ID: 86
+> **Parameters:** WORD wPlayerID, BYTE AnimLibLength, char AnimLib[], BYTE AnimNameLength, char AnimName[], float fDelta, float fDelta, bool loop, bool lockx, bool locky, bool freeze, int time
+
+* ### ClearPlayerAnimation - ID: 87
+> **Parameters:** WORD wPlayerID
+
+* ### SetPlayerName - ID: 11
+> **Parameters:** WORD wPlayerID, BYTE NameLength, char[] Name 
+
+* ### SetPlayerPos - ID: 12
+> **Parameters:** float x, float y, float z
+
+* ### SetPlayerPosFindZ - ID: 13
+> **Parameters:** float x, float y, float z
+
+* ### SetPlayerSkillLevel - ID: 34
+> **Parameters:** WORD wPlayerID, DWORD dSkillID, WORD wLevel
+
+* ### SetPlayerSkin - ID: 153
+> **Parameters:** WORD wPlayerID, DWORD dSkinID
+
+* ### SetPlayerTime - ID: 29
+> **Parameters:** BYTE bHour, BYTE bSecond
+
+* ### SetPlayerSpecialAction - ID: 88
+> **Parameters:** BYTE bActionID
+
+* ### SetPlayerWeather - ID: 152
+> **Parameters:** BYTE bWeatherID
+
+* ### SetWorldBounds - ID: 17
+> **Parameters:** float max_x, float min_x, float max_y, float min_y
+
+* ### SetPlayerVelocity - ID: 90
+> **Parameters:** float x, float y, float z
+
+* ### TogglePlayerControllable - ID: 15
+> **Parameters:** BYTE moveable
+
+>**Additional Information:** moveable must be 1 to enable and 0 to disable.
+
+* ### TogglePlayerSpectating - ID: 124
+> **Parameters:** BYTE spectating
+
+>**Additional Information:** spectating must be 1 to enable and 0 to disable.
+
+* ### ToggleClock - ID: 30
+> **Parameters:** BYTE toggle
+
+>**Additional Information:** toggle must be 1 to enable and 0 to disable.
+
+* ### SetPlayerTeam - ID: 69
+> **Parameters:** WORD wPlayerID, BYTE bTeamID
+
+* ### PlayerPlaySound - ID: 16
+> **Parameters:** DWORD soundid, float x, float y, float z
+
+* ### GivePlayerMoney - ID: 18
+> **Parameters:** DWORD dMoney
+
+* ### ResetPlayerMoney - ID: 20
+> **Parameters:** There are no parameters, just send this RPC to the player you wish to reset the money.
+
+* ### ResetPlayerWeapons - ID: 21
+> **Parameters:** There are no parameters, just send this RPC to the player you wish to reset the weapons.
+
+* ### PlayAudioStream - ID: 41
+> **Parameters:** BYTE UrlLength, char[] Url, float x, float y, float z, float radius, BYTE UsePos
+
+>**Additional Information:** BYTE UsePos must be 1 if you want the sound to play at the position it was set, otherwise send it as 0.
+
+* ### RemoveBuilding - ID: 43
+> **Parameters:** DWORD dObjectModel, float x, float y, float z, float radius
+
+* ### SetPlayerArmour - ID: 66
+> **Parameters:** float armour
+
+* ### SetPlayerAmmo - ID: 145
+> **Parameters:** BYTE bWeaponID, WORD wAmmo
+
+* ### SetPlayerCameraBehindPlayer - ID: 162
+> **Parameters:** There are no parameters, just send this RPC to the player you wish to set the camera behind.
+
+* ### SetArmedWeapon - ID: 67
+> **Parameters:** DWORD dWeaponID
+
+* ### WorldPlayerAdd - ID: 32
+> **Parameters:** WORD wPlayerID
+
+* ### WorldPlayerRemove - ID: 163
+> **Parameters:** WORD wPlayerID
+
+* ### CreateExplosion - ID: 79
+> **Parameters:** float X, float Y, float Z, int type, float radius
+
+* ### SendDeathMessage - ID: 55
+> **Parameters:** WORD wKillerID, WORD wPlayerID, BYTE reason
+
+* ### SendClientMessage - ID: 93
+> **Parameters:** DWORD dColor, DWORD dMessageLength, char[] Message
+
+* ### SetPlayerDrunkLevel - ID: 35
+> **Parameters:** DWORD dDrunkLevel
+
+* ### SetPlayerFightingStyle - ID: 89
+> **Parameters:** WORD wPlayerID, BYTE fightstyle
+
+* ### SetPlayerInterior - ID: 157
+> **Parameters:** BYTE bInteriorID
+
+* ### SetPlayerColor - ID: 72
+> **Parameters:** WORD wPlayerID, DWORD dColor
+
+* ### ForceClassSelection - ID: 74
+> **Parameters:** WORD wPlayerID
+
+* ### ToggleWidescreen - ID: 111
+> **Parameters:** bool enable
+
+* ### SetPlayerWantedLevel - ID: 133
+> **Parameters:** BYTE bWantedLevel
+
+* ### SetPlayerCameraPos - ID: 157
+> **Parameters:** float lookposX, float lookposY, float lookposZ
+
+* ### SetPlayerCameraLookAt - ID: 158
+> **Parameters:** float lookposX, float lookposY, float lookposZ, BYTE cutType
 
 ## Spectate
 

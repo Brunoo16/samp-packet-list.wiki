@@ -6,7 +6,7 @@
 
 * [What is RPC?](https://github.com/Jelly23/RPC-List/wiki/What-is-RPC%3F)
 * [RPC List](https://github.com/Jelly23/RPC-List/wiki/RPC-List)
-  * [Incoming RPCs](https://github.com/Jelly23/RPC-List/wiki/RPC-List#incoming-rpcs)
+  * [Outcoming RPCs](https://github.com/Jelly23/RPC-List/wiki/RPC-List#incoming-rpcs)
      * [Actors](https://github.com/Jelly23/RPC-List/wiki/RPC-List#actors)
      * [Attached Objects](https://github.com/Jelly23/RPC-List/wiki/RPC-List#attached-objects)
      * [Chat Bubble](https://github.com/Jelly23/RPC-List/wiki/RPC-List#chat-bubble)
@@ -24,5 +24,5 @@
      * [TextDraws](https://github.com/Jelly23/RPC-List/wiki/RPC-List#textdraws)
      * [Vehicles](https://github.com/Jelly23/RPC-List/wiki/RPC-List#vehicles)
      * [3D Labels](https://github.com/Jelly23/RPC-List/wiki/RPC-List#3d-text-labels)
-  * [Outcoming RPCs](https://github.com/Jelly23/RPC-List/wiki/RPC-List#incoming-rpcs)
+  * [Incoming RPCs](https://github.com/Jelly23/RPC-List/wiki/RPC-List#incoming-rpcs)
      * [Client Check](https://github.com/Jelly23/RPC-List/wiki/RPC-List#clientcheck---103)

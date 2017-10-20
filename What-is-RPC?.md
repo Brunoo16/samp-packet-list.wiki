@@ -8,6 +8,6 @@ The client also sends Remote Procedure Calls back. Say you entered a vehicle, yo
 
 # RPC Types
 
-* Incoming RPCs: RPCs sent by the server to the client.
-* Outcoming RPCs: RPCs sent by the client to the server.
+* Outcoming RPCs: RPCs sent by the server to the client.
+* Incoming RPCs: RPCs sent by the client to the server.
 

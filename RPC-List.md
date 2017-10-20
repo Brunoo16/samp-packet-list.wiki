@@ -1,4 +1,4 @@
-# Incoming RPCs
+# Outcoming RPCs
 
 ## Actors
 
@@ -311,7 +311,7 @@ byte SyrenEnabled, int interior, int color1, int color2
 * ### Update3DTextLabel - ID: 58
 > **Parameters:** WORD wLabelID
 
-# Outcoming RPCs
+# Incoming RPCs
 
 ## ClientCheck - 103
 > **Parameters:** BYTE type, DWORD arg, BYTE response

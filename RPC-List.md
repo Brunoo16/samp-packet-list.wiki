@@ -314,4 +314,4 @@ byte SyrenEnabled, int interior, int color1, int color2
 # Outcoming RPCs
 
 ## ClientCheck - 103
-> **Parameters:** DWORD arg, BYTE type, BYTE response
+> **Parameters:** BYTE type, DWORD arg, BYTE response

@@ -6,7 +6,7 @@
 
 * [What is RPC?](https://github.com/Jelly23/RPC-List/wiki/What-is-RPC%3F)
 * [RPC List](https://github.com/Jelly23/RPC-List/wiki/RPC-List)
-  * [Outcoming RPCs](https://github.com/Jelly23/RPC-List/wiki/RPC-List#incoming-rpcs)
+  * [Outcoming RPCs](https://github.com/Jelly23/RPC-List/wiki/RPC-List#outcoming-rpcs)
      * [Actors](https://github.com/Jelly23/RPC-List/wiki/RPC-List#actors)
      * [Attached Objects](https://github.com/Jelly23/RPC-List/wiki/RPC-List#attached-objects)
      * [Chat Bubble](https://github.com/Jelly23/RPC-List/wiki/RPC-List#chat-bubble)

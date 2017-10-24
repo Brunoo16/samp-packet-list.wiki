@@ -85,6 +85,11 @@
 
 ## Objects
 
+* ### CreateObject - ID: 44
+> **Parameters:** WORD wObjectID, int ModelID, float x, float y, float z, float rotx, float roty, float rotz, float DrawDistance, BYTE NoCameraCol, WORD attachedObject, WORD attachedVehicle, float AttachOffsetX, float AttachOffsetY, float AttachOffsetZ, float AttachRotX, float AttachRotY, float AttachRotZ, BYTE SyncRotation
+
+>**Additional Information:** This RPC has multiple usages, such as determining if the object is attached to a vehicle or object. If you don't want this object to be attached to an object or vehicle, just make sure the parameters "attachedVehicle" or "attachedObject" have the value -1.
+
 * ### SelectObject - ID: 27
 > **Parameters:** WORD wObjectID
 

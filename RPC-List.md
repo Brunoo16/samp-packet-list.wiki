@@ -124,6 +124,9 @@
 * ### ClearPlayerAnimation - ID: 87
 > **Parameters:** WORD wPlayerID
 
+* ### DeathBroadcast - ID: 166
+> **Parameters:** WORD wPlayerID
+
 * ### SetPlayerName - ID: 11
 > **Parameters:** WORD wPlayerID, BYTE NameLength, char[] Name, BYTE ShowNameUpdate 
 

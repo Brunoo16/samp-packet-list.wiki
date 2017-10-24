@@ -114,7 +114,7 @@
 ## Pickups
 
 * ### CreatePickup - ID: 95
-> **Parameters:** DWORD dPickupID, DWORD dModelID, DWORD dSpawnType, float x, float y, float z
+> **Parameters:** DWORD dPickupID, DWORD dModelID, DWORD dSpawnType, float x, float y, float z, int vworld
 
 ## Player
 

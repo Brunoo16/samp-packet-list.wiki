@@ -90,6 +90,9 @@
 
 >**Additional Information:** This RPC has multiple usages, such as determining if the object is attached to a vehicle or object. If you don't want this object to be attached to an object or vehicle, just make sure the parameters "attachedVehicle" or "attachedObject" have the value -1.
 
+* ### AttachObjectToPlayer - ID: 75
+> **Parameters:** WORD wObjectID, WORD wPlayerID, float x, float y, float z, float Rotx, float Roty, float Rotz
+
 * ### SelectObject - ID: 27
 > **Parameters:** WORD wObjectID
 
@@ -122,7 +125,7 @@
 > **Parameters:** WORD wPlayerID
 
 * ### SetPlayerName - ID: 11
-> **Parameters:** WORD wPlayerID, BYTE NameLength, char[] Name 
+> **Parameters:** WORD wPlayerID, BYTE NameLength, char[] Name, BYTE ShowNameUpdate 
 
 * ### SetPlayerPos - ID: 12
 > **Parameters:** float x, float y, float z

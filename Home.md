@@ -7,4 +7,6 @@ Information about Remote Procedure Calls, mainly for people using [Pawn.RakNet](
 * IDs.
 * Parameters.
 * RPC Types.
+* Priorities.
+* Reliabilities.
 * Usage information.

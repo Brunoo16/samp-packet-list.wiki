@@ -324,5 +324,43 @@ byte SyrenEnabled, int interior, int color1, int color2
 
 # Incoming RPCs
 
-## ClientCheck - 103
+## EnterVehicle - 26
+> **Parameters:** WORD wVehicleID, BYTE bSeat
+
+## ExitVehicle - 154
+> **Parameters:** WORD wVehicleID
+
+## SendSpawn - 52
+> **Parameters:** No parameters.
+
+## SendChatMessage - 101
+> **Parameters:** DWORD length, char[] ChatMessage
+
+## InteriorChangeNotification - 118
+> **Parameters:** BYTE bInteriorID
+
+## SendDeathNotification - 53
+> **Parameters:** BYTE bReason, WORD wKillerID
+
+## SendCommand - 50
+> **Parameters:** DWORD length, char[] commandtext
+
+## ClientCheckResponse - 103
 > **Parameters:** BYTE type, DWORD arg, BYTE response
+
+## GiveTakeDamage - 115
+> **Parameters:** bool bGiveOrTake, WORD wPlayerID, float damage_amount, DWORD dWeaponID
+
+>**Additional Information:** if bGiveOrTake is false, wPlayerID will receive the damage. If bGiveOrTake is true, wPlayerID will send the damage.
+
+## ClickMap - 119
+> **Parameters:** float X, float Y, float Z
+
+## RequestClass - 128
+> **Parameters:** WORD ClassID
+
+## RequestSpawn - 129
+> **Parameters:** No parameters.
+
+## UpdateScoresAndPings - 155
+> **Parameters:** No parameters.

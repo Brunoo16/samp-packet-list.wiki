@@ -345,6 +345,9 @@ byte SyrenEnabled, int interior, int color1, int color2
 ## SendCommand - 50
 > **Parameters:** DWORD length, char[] commandtext
 
+## SendDialogResponse - 62
+> **Parameters:** WORD wDialogID, BYTE bResponse, WORD wListBoxItem, BYTE bTextLength, char[] Text
+
 ## ClientCheckResponse - 103
 > **Parameters:** BYTE type, DWORD arg, BYTE response
 

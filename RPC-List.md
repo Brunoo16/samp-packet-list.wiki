@@ -360,10 +360,13 @@ byte SyrenEnabled, int interior, int color1, int color2
 > **Parameters:** float X, float Y, float Z
 
 ## RequestClass - 128
-> **Parameters:** WORD ClassID
+> **Parameters:** WORD wClassID
 
 ## RequestSpawn - 129
 > **Parameters:** No parameters.
+
+## OnPlayerPickupPickup - 131
+> **Parameters:** DWORD dPickupID
 
 ## UpdateScoresAndPings - 155
 > **Parameters:** No parameters.

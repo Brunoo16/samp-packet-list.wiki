@@ -273,7 +273,7 @@
 > **Parameters:** WORD wTextDrawID, BYTE TextLength, char[] Text
 
 * ### ShowTextDraw - ID: 134
-> **Parameters:** BYTE byteFlags, float fLetterWidth, float fLetterHeight, DWORD dwLetterColor, float fLineWidth, float fLineHeight, DWORD dwBoxColor, BYTE byteShadow, BYTE byteOutline, DWORD dwBackgroundColor, BYTE byteStyle, BYTE byteSelectable, float fX, float fY, WORD wModelID, float fRotX, float fRotY, float fRotZ, float fZoom, WORD wColor1, WORD wColor2, char szText[1024]
+> **Parameters:** WORD wTextDrawID, BYTE byteFlags, float fLetterWidth, float fLetterHeight, DWORD dwLetterColor, float fLineWidth, float fLineHeight, DWORD dwBoxColor, BYTE byteShadow, BYTE byteOutline, DWORD dwBackgroundColor, BYTE byteStyle, BYTE byteSelectable, float fX, float fY, WORD wModelID, float fRotX, float fRotY, float fRotZ, float fZoom, WORD wColor1, WORD wColor2, char szText[1024]
 
 * ### HideTextDraw - ID: 135
 > **Parameters:** WORD wTextDrawID

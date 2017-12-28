@@ -208,7 +208,7 @@
 > **Parameters:** DWORD dWeaponID
 
 * ### WorldPlayerAdd - ID: 32
-> **Parameters:** WORD wPlayerID
+> **Parameters:** WORD wPlayerID, uint8 team, DWORD dSkinId, float PosX, float PosY, float PosZ, float facing_angle, DWORD player_color, uint8 fighting_style
 
 * ### WorldPlayerRemove - ID: 163
 > **Parameters:** WORD wPlayerID

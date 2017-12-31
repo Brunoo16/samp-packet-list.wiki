@@ -352,7 +352,7 @@ byte SyrenEnabled, int interior, int color1, int color2
 > **Parameters:** BYTE type, DWORD arg, BYTE response
 
 ## GiveTakeDamage - 115
-> **Parameters:** bool bGiveOrTake, WORD wPlayerID, float damage_amount, DWORD dWeaponID
+> **Parameters:** bool bGiveOrTake, WORD wPlayerID, float damage_amount, DWORD dWeaponID, int bodypart
 
 >**Additional Information:** if bGiveOrTake is false, wPlayerID will receive the damage. If bGiveOrTake is true, wPlayerID will send the damage.
 

@@ -311,8 +311,7 @@
 > **Parameters:** WORD wVehicleID, byte bObjective, byte bDoorsLocked
 
 * ### WorldVehicleAdd - ID: 164
-> **Parameters:** WORD wVehicleID, int ModelID, float X, float Y, float Z, float Rot, int respawntime,
-byte SyrenEnabled, int interior, int color1, int color2
+> **Parameters:** Updating...
 
 * ### WorldVehicleRemove - ID: 165
 > **Parameters:** WORD wVehicleID

@@ -3,7 +3,7 @@
 ## Actors
 
 * ### ShowActor - ID: 171
-> **Parameters:** WORD wActorID, int SkinID, float X, float Y, float Z, float Angle, float Health
+> **Parameters:** WORD wActorID, int SkinID, float X, float Y, float Z, float Angle, float Health 
 
 * ### HideActor - ID: 172
 > **Parameters:** WORD wActorID

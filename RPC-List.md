@@ -195,6 +195,9 @@
 * ### RemoveBuilding - ID: 43
 > **Parameters:** DWORD dObjectModel, float x, float y, float z, float radius
 
+* ### SetPlayerHealth - ID: 14
+> **Parameters:** float health
+
 * ### SetPlayerArmour - ID: 66
 > **Parameters:** float armour
 

@@ -314,7 +314,7 @@
 > **Parameters:** WORD wVehicleID, byte bObjective, byte bDoorsLocked
 
 * ### WorldVehicleAdd - ID: 164
-> **Parameters:** WORD wVehicleID, DWORD ModelID, float X, float Y, float Z, float Angle, BYTE InteriorColor1, BYTE InteriorColor2, float Health, BYTE interior, DWORD DoorDamageStatus, DWORD PanelDamageStatus, BYTE LightDamageStatus, BYTE tireDamageStatus, BYTE addsiren, BYTE modslot0, BYTE modslot1, BYTE modslot2, BYTE modslot3, BYTE modslot4, BYTE modslot5, BYTE modslot6, BYTE modslot7, BYTE modslot8, BYTE modslot9, BYTE modslot10, BYTE modslot11, BYTE modslot12, BYTE modslot13, BYTE PaintJob, DWORD BodyColor1, DWORD BodyColor2
+> **Parameters:** INT16 wVehicleID, INT32 ModelID, float X, float Y, float Z, float Angle, INT8 InteriorColor1, INT8 InteriorColor2, float Health, INT8 interior, INT32 DoorDamageStatus, INT32 PanelDamageStatus, INT8 LightDamageStatus, INT8 tireDamageStatus, INT8 addsiren, INT8 modslot0, INT8 modslot1, INT8 modslot2, INT8 modslot3, INT8 modslot4, INT8 modslot5, INT8 modslot6, INT8 modslot7, INT8 modslot8, INT8 modslot9, INT8 modslot10, INT8 modslot11, INT8 modslot12, INT8 modslot13, INT8 PaintJob, INT32 BodyColor1, INT32 BodyColor2
 
 * ### WorldVehicleRemove - ID: 165
 > **Parameters:** WORD wVehicleID

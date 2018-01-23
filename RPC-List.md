@@ -187,6 +187,9 @@
 * ### ResetPlayerWeapons - ID: 21
 > **Parameters:** There are no parameters, just send this RPC to the player you wish to reset the weapons.
 
+* ### GivePlayerWeapon - ID: 22
+> **Parameters:** DWORD dWeaponID, DWORD dBullets
+
 * ### PlayAudioStream - ID: 41
 > **Parameters:** BYTE UrlLength, char[] Url, float x, float y, float z, float radius, BYTE UsePos
 

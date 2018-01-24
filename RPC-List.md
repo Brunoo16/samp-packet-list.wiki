@@ -330,7 +330,9 @@
 # Incoming RPCs
 
 ## EnterVehicle - 26
-> **Parameters:** UINT16 wVehicleID, UINT8 bSeat
+> **Parameters:** UINT16 wVehicleID, UINT8 bIsPassenger
+
+>**Additional Information:** if bIsPassenger is 0, the player is about to enter the driver seat. If bIsPassenger is 1, the player is about to enter any of the passenger seats in the vehicle.
 
 ## ExitVehicle - 154
 > **Parameters:** UINT16 wVehicleID

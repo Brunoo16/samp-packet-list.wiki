@@ -128,7 +128,7 @@
 > **Parameters:** UINT16 wPlayerID
 
 * ### SetPlayerName - ID: 11
-> **Parameters:** UINT16 wPlayerID, UINT8 NameLength, char[] Name, UINT8 ShowNameUpdate 
+> **Parameters:** UINT16 wPlayerID, UINT8 NameLength, char[] Name, UINT8 success 
 
 * ### SetPlayerPos - ID: 12
 > **Parameters:** float x, float y, float z

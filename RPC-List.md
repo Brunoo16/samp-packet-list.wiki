@@ -75,6 +75,9 @@
 
 ## Map Icons
 
+* ### SetPlayerMapIcon - ID: 56
+> **Parameters:** UINT8 bIconID, float posX, float posY, float posZ, UINT8 type, UINT32 color, UINT8 style
+
 * ### RemovePlayerMapIcon - ID: 144
 > **Parameters:** UINT8 bIconID
 

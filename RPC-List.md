@@ -379,4 +379,4 @@
 > **Parameters:** UINT32 dPickupID
 
 ## UpdateScoresAndPings - 155
-> **Parameters:** UINT16 wPlayerID, INT32 Score, INT32 Ping
+> **Parameters:** No parameters.

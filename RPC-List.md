@@ -279,7 +279,7 @@
 > **Parameters:** UINT16 wTextDrawID, UINT8 TextLength, char[] Text
 
 * ### ShowTextDraw - ID: 134
-> **Parameters:** UINT16 wTextDrawID, UINT8 UINT8Flags, float fLetterWidth, float fLetterHeight, UINT32 dwLetterColor, float fLineWidth, float fLineHeight, UINT32 dwBoxColor, UINT8 UINT8Shadow, UINT8 UINT8Outline, UINT32 dwBackgroundColor, UINT8 UINT8Style, UINT8 UINT8Selectable, float fX, float fY, UINT16 wModelID, float fRotX, float fRotY, float fRotZ, float fZoom, UINT16 wColor1, UINT16 wColor2, char szText[1024]
+> **Parameters:** UINT16 wTextDrawID, UINT8 Flags, float fLetterWidth, float fLetterHeight, UINT32 dwLetterColor, float fLineWidth, float fLineHeight, UINT32 dwBoxColor, UINT8 Shadow, UINT8 Outline, UINT32 dwBackgroundColor, UINT8 Style, UINT8 Selectable, float fX, float fY, UINT16 wModelID, float fRotX, float fRotY, float fRotZ, float fZoom, UINT16 wColor1, UINT16 wColor2, char[] szText
 
 * ### HideTextDraw - ID: 135
 > **Parameters:** UINT16 wTextDrawID

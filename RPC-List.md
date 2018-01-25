@@ -241,7 +241,7 @@
 > **Parameters:** UINT16 wPlayerID, UINT32 dColor
 
 * ### ForceClassSelection - ID: 74
-> **Parameters:** UINT16 wPlayerID
+> **Parameters:** There are no parameters, just send this RPC to the player you wish to force class selection for.
 
 * ### ToggleWidescreen - ID: 111
 > **Parameters:** bool enable

@@ -381,5 +381,13 @@
 ## OnPlayerPickupPickup - 131
 > **Parameters:** UINT32 dPickupID
 
+## OnPlayerEditAttachedObject- 116
+> **Parameters:** UINT32 response, UINT32 index, UINT32 model, UINT32 bone, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ, float scaleX, float scaleY, float scaleZ, INT32 color1, INT32 color2
+
+## OnPlayerEditObject - 117
+> **Parameters:** bool PlayerObject, UINT16 objectid, UINT32 response, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ
+
+>**Additional Information:** if PlayerObject is true, it means the object edited is a player object, otherwise it would be false.
+
 ## UpdateScoresAndPings - 155
 > **Parameters:** No parameters.

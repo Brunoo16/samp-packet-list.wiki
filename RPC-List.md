@@ -1,5 +1,16 @@
 # Outcoming RPCs
 
+## Spawn Info
+
+* ### SetSpawnInfo - ID: 68
+> **Parameters:** UINT8 byteTeam, INT32 iSkin, UINT8 unk, float X, float Y, float Z, FLOAT fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
+
+* ### RequestClass - ID: 128
+> **Parameters:** UINT8 bRequestOutcome, UINT8 byteTeam, INT32 iSkin, UINT8 unk, float X, float Y, float Z, FLOAT fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
+
+>**Additional Information:** if bRequestOutcome is false, it means the ClassID recieved was invalid, and the rest of the Bitstream is empty. The data after bRequestOutcome is identical to the one of SetSpawnInfo.
+
+
 ## Actors
 
 * ### ShowActor - ID: 171
@@ -391,3 +402,6 @@
 
 ## UpdateScoresAndPings - 155
 > **Parameters:** No parameters.
+
+## ClientJoin - 25
+> **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char NickName[], UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char auth_key[], UINT8 iClientVerLen, char ClientVersion[]

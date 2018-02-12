@@ -19,6 +19,7 @@
      * [Objects](https://github.com/Jelly23/RPC-List/wiki/RPC-List#objects)
      * [Pickups](https://github.com/Jelly23/RPC-List/wiki/RPC-List#pickups)
      * [Player](https://github.com/Jelly23/RPC-List/wiki/RPC-List#player)
+     * [Spawn Info](https://github.com/Jelly23/RPC-List/wiki/RPC-List#spawn-info)
      * [Spectate](https://github.com/Jelly23/RPC-List/wiki/RPC-List#spectate)
      * [Stunt Bonus](https://github.com/Jelly23/RPC-List/wiki/RPC-List#stunt-bonus)
      * [TextDraws](https://github.com/Jelly23/RPC-List/wiki/RPC-List#textdraws)
@@ -41,3 +42,4 @@
      * [OnPlayerEditAttachedObject](https://github.com/Jelly23/RPC-List/wiki/RPC-List#onplayereditattachedobject--116)
      * [OnPlayerEditObject](https://github.com/Jelly23/RPC-List/wiki/RPC-List#onplayereditobject---117)
      * [Update scores and pings](https://github.com/Jelly23/RPC-List/wiki/RPC-List#updatescoresandpings---155)
+     * [ClientJoin](https://github.com/Jelly23/RPC-List/wiki/RPC-List#clientjoin---25)

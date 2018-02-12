@@ -39,4 +39,5 @@
      * [Request Class](https://github.com/Jelly23/RPC-List/wiki/RPC-List#requestclass---128)
      * [OnPlayerPickupPickup](https://github.com/Jelly23/RPC-List/wiki/RPC-List#onplayerpickuppickup---131)
      * [OnPlayerEditAttachedObject](https://github.com/Jelly23/RPC-List/wiki/RPC-List#onplayereditattachedobject--116)
+     * [OnPlayerEditObject](https://github.com/Jelly23/RPC-List/wiki/RPC-List#onplayereditobject---117)
      * [Update scores and pings](https://github.com/Jelly23/RPC-List/wiki/RPC-List#updatescoresandpings---155)

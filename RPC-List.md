@@ -1,16 +1,5 @@
 # Outcoming RPCs
 
-## Spawn Info
-
-* ### SetSpawnInfo - ID: 68
-> **Parameters:** UINT8 byteTeam, INT32 iSkin, UINT8 unk, float X, float Y, float Z, FLOAT fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
-
-* ### RequestClass - ID: 128
-> **Parameters:** UINT8 bRequestOutcome, UINT8 byteTeam, INT32 iSkin, UINT8 unk, float X, float Y, float Z, FLOAT fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
-
->**Additional Information:** if bRequestOutcome is false, it means the ClassID recieved was invalid, and the rest of the Bitstream is empty. The data after bRequestOutcome is identical to the one of SetSpawnInfo.
-
-
 ## Actors
 
 * ### ShowActor - ID: 171
@@ -271,6 +260,17 @@
 
 * ### SetPlayerCameraLookAt - ID: 158
 > **Parameters:** float lookposX, float lookposY, float lookposZ, UINT8 cutType
+
+## Spawn Info
+
+* ### SetSpawnInfo - ID: 68
+> **Parameters:** UINT8 byteTeam, INT32 iSkin, UINT8 unk, float X, float Y, float Z, FLOAT fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
+
+* ### RequestClass - ID: 128
+> **Parameters:** UINT8 bRequestOutcome, UINT8 byteTeam, INT32 iSkin, UINT8 unk, float X, float Y, float Z, FLOAT fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
+
+>**Additional Information:** if bRequestOutcome is false, it means the ClassID recieved was invalid, and the rest of the Bitstream is empty. The data after bRequestOutcome is identical to the one of SetSpawnInfo.
+
 
 ## Spectate
 

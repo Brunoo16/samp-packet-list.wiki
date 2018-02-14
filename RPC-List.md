@@ -121,7 +121,7 @@
 
 ## Player
 
-* ### UpdateScoresPingsIPs- ID: 155
+* ### UpdateScoresAndPings - ID: 155
 > **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping
 
 * ### ApplyPlayerAnimation - ID: 86

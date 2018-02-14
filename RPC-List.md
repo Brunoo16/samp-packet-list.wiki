@@ -121,6 +121,9 @@
 
 ## Player
 
+* ### UpdateScoresPingsIPs- ID: 155
+> **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping
+
 * ### ApplyPlayerAnimation - ID: 86
 > **Parameters:** UINT16 wPlayerID, UINT8 AnimLibLength, char AnimLib[], UINT8 AnimNameLength, char AnimName[], float fDelta, float fDelta, bool loop, bool lockx, bool locky, bool freeze, UINT32 dTime
 

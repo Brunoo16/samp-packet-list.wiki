@@ -209,10 +209,10 @@
 * ### PlayAudioStream - ID: 41
 > **Parameters:** UINT8 UrlLength, char[] Url, float x, float y, float z, float radius, UINT8 UsePos
 
+>**Additional Information:** UINT8 UsePos must be 1 if you want the sound to play at the position it was set, otherwise send it as 0.
+
 * ### StopAudioStream - ID: 42
 > **Parameters:** There are no parameters, just send this RPC to the player you wish to stop the audio stream for.
-
->**Additional Information:** UINT8 UsePos must be 1 if you want the sound to play at the position it was set, otherwise send it as 0.
 
 * ### RemoveBuilding - ID: 43
 > **Parameters:** UINT32 dObjectModel, float x, float y, float z, float radius

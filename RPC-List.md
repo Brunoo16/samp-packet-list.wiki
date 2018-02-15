@@ -121,6 +121,16 @@
 
 ## Player
 
+* ### ServerQuit - ID: 138
+> **Parameters:** UINT16 wPlayerID, UINT8 reason
+
+>**Additional Information:** reasons: 0 = Timeout, 1 = Quit, 2 = Kick/Ban.
+
+* ### ServerJoin - ID: 137
+> **Parameters:** UINT16 wPlayerID, INT32 UnknownParameter, UINT8 isNPC, UINT8 PlayerNameLength, char[] PlayerName
+
+>**Additional Information:** reasons: Keep the unknown parameter as 0.
+
 * ### UpdateScoresAndPings - ID: 155
 > **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping
 

@@ -418,3 +418,8 @@
 
 ## ClientJoin - 25
 > **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char NickName[], UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char auth_key[], UINT8 iClientVerLen, char ClientVersion[]
+
+## NPCJoin - 54
+> **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char NickName[], UINT32 uiClientChallengeResponse
+
+>**Additional Information:** this RPC will only get sent by NPCs.

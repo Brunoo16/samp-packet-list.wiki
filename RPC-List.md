@@ -93,6 +93,12 @@
 
 >**Additional Information:** This RPC has multiple usages, such as determining if the object is attached to a vehicle or object. If you don't want this object to be attached to an object or vehicle, just make sure the parameters "attachedVehicle" or "attachedObject" have the value -1.
 
+* ### SetPlayerObjectMaterial(Text)- ID: 84
+> **Parameters For Material:** UINT16 wObjectID, UINT8 MaterialType, UINT8 MaterialID, UINT16 ModelID, UINT8 libraryNameLength, char libraryName[], UINT8 textureNameLength, char textureName[], UINT32 color
+> **Parameters For MaterialText:** UINT16 wObjectID, UINT8 MaterialType, UINT8 MaterialID, UINT8 MaterialSize, UINT8 fontNameLength, char fontName[], UINT8 FontSize, UINT8 Bold, UNIT32 FontColor, UNIT32 BackgroundColor, UNIT8 Align, CSTRING text[2048]
+
+>**Additional Information:** Incognito's Streamer plugin uses this RPC, too. This RPC has multiple usages, you have to check for MaterialType to see if it's SetPlayerObjectMaterial or SetPlayerObjectMaterial.
+
 * ### AttachObjectToPlayer - ID: 75
 > **Parameters:** UINT16 wObjectID, UINT16 wPlayerID, float x, float y, float z, float Rotx, float Roty, float Rotz
 

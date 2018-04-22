@@ -81,6 +81,14 @@
 * ### RemovePlayerMapIcon - ID: 144
 > **Parameters:** UINT8 bIconID
 
+## Menus
+
+* ### ShowMenu - ID: 77
+> **Parameters:** UINT8 MenuID
+
+* ### HideMenu - ID: 78
+> **Parameters:** UINT8 MenuID
+
 ## Name Tags
 
 * ### ShowPlayerNameTag - ID: 80
@@ -407,6 +415,12 @@
 > **Parameters:** UINT16 wClassID
 
 ## RequestSpawn - 129
+> **Parameters:** No parameters.
+
+## OnPlayerSelectedMenuRow - 132
+> **Parameters:** UINT8 row
+
+## OnPlayerExitedMenu - 140
 > **Parameters:** No parameters.
 
 ## OnPlayerPickupPickup - 131

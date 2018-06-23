@@ -49,3 +49,5 @@
      * [NPCJoin](https://github.com/Jelly23/RPC-List/wiki/RPC-List#npcjoin---54)
 
 ### Packet Information
+
+* [Packet List](https://github.com/Jelly23/RPC-List/wiki/Packet-List)

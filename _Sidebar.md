@@ -47,3 +47,5 @@
      * [Update scores and pings](https://github.com/Jelly23/RPC-List/wiki/RPC-List#updatescoresandpings---155)
      * [ClientJoin](https://github.com/Jelly23/RPC-List/wiki/RPC-List#clientjoin---25)
      * [NPCJoin](https://github.com/Jelly23/RPC-List/wiki/RPC-List#npcjoin---54)
+
+### Packet Information

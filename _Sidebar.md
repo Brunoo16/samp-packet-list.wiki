@@ -47,7 +47,16 @@
      * [Update scores and pings](https://github.com/Jelly23/RPC-List/wiki/RPC-List#updatescoresandpings---155)
      * [ClientJoin](https://github.com/Jelly23/RPC-List/wiki/RPC-List#clientjoin---25)
      * [NPCJoin](https://github.com/Jelly23/RPC-List/wiki/RPC-List#npcjoin---54)
-
+     
 ### Packet Information
 
 * [Packet List](https://github.com/Jelly23/RPC-List/wiki/Packet-List)
+     * [ID_ONFOOT_SYNC](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_onfoot_sync---id-207)
+     * [ID_DRIVER_SYNC](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_driver_sync---id-200)
+     * [ID_PASSENGER_SYNC](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_passenger_sync---id-211)
+     * [ID_TRAILER_SYNC](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_trailer_sync---id-210)
+     * [ID_UNOCCUPIED_SYNC](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_unoccupied_sync---id-209)
+     * [ID_AIM_SYNC](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_aim_sync---id-203)
+     * [ID_BULLET_SYNC](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_bullet_sync---id-206)
+     * [ID_RCON_COMMAND](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_rcon_command---id-201)
+     * [ID_WEAPONS_UPDATE](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_weapons_update---id-204)

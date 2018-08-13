@@ -2,7 +2,7 @@
 
 Remote Procedure Call (RPC) is a protocol used to request a service from a client located in another computer on a network without having to understand the network's details.
 
-Say you exploded a player, the server will be sending an RPC to the client requesting the explosion to be created.
+Say you set the health of a player, the server will send an RPC to the client, calling an internal function and setting it.
 
 The client also sends Remote Procedure Calls back. Say you entered a vehicle, your client will send an enter notification to the server, in that case, an RPC informing such event (RPC_EnterVehicle) will be sent.
 

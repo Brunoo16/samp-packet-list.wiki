@@ -404,7 +404,7 @@
 > **Parameters:** UINT8 type, UINT32 arg, UINT8 response
 
 ## GiveTakeDamage - 115
-> **Parameters:** UINT8 bGiveOrTake, UINT16 wPlayerID, float damage_amount, UINT32 dWeaponID, UINT32 dBodypart
+> **Parameters:** bool bGiveOrTake, UINT16 wPlayerID, float damage_amount, UINT32 dWeaponID, UINT32 dBodypart
 
 >**Additional Information:** if bGiveOrTake is 0, wPlayerID will receive the damage. If bGiveOrTake is 1, wPlayerID will send the damage.
 

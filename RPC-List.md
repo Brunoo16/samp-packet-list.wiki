@@ -49,6 +49,11 @@
 * ### SetCheckpoint - ID: 107
 > **Parameters:** float x, float y, float z, float radius
 
+## Dialogs
+
+* ### ShowDialog - ID: 61
+> **Parameters:** UINT16 wDialogID, UINT8 bDialogStyle, UINT8 bTitleLength, char[] szTitle, UINT8 bButton1Len, char[] szButton1, UINT8 bButton2Len, char[] szButton2, CSTRING szInfo
+
 ## Gang Zones
 
 * ### AddGangZone - ID: 108

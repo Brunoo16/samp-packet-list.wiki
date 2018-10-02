@@ -11,6 +11,7 @@
      * [Attached Objects](https://github.com/Jelly23/RPC-List/wiki/RPC-List#attached-objects)
      * [Chat Bubble](https://github.com/Jelly23/RPC-List/wiki/RPC-List#chat-bubble)
      * [Checkpoints](https://github.com/Jelly23/RPC-List/wiki/RPC-List#checkpoints)
+     * [Dialogs](https://github.com/Jelly23/RPC-List/wiki/RPC-List#dialogs)
      * [Gang Zones](https://github.com/Jelly23/RPC-List/wiki/RPC-List#gang-zones)
      * [Game Text](https://github.com/Jelly23/RPC-List/wiki/RPC-List#game-text)
      * [Gravity](https://github.com/Jelly23/RPC-List/wiki/RPC-List#gravity)

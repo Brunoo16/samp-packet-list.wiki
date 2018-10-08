@@ -27,6 +27,7 @@
      * [TextDraws](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#textdraws)
      * [Vehicles](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#vehicles)
      * [3D Labels](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#3d-text-labels)
+     * [Targeting](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#targeting)
   * [Incoming RPCs](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#incoming-rpcs)
      * [Enter Vehicle](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#entervehicle---26)
      * [Exit Vehicle](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#exitvehicle---154)
@@ -48,6 +49,7 @@
      * [Update scores and pings](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#updatescoresandpings---155)
      * [ClientJoin](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#clientjoin---25)
      * [NPCJoin](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#npcjoin---54)
+     * [Camera Target](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#oncameratarget---168)
      
 ### Packet Information
 

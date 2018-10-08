@@ -377,6 +377,10 @@
 * ### Update3DTextLabel - ID: 58
 > **Parameters:** UINT16 wLabelID
 
+## Targeting
+* ### SetTargeting - 170
+> **Parameters:**  bool bEnabled
+
 # Incoming RPCs
 
 ## EnterVehicle - 26
@@ -449,3 +453,8 @@
 > **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char NickName[], UINT32 uiClientChallengeResponse
 
 >**Additional Information:** this RPC will only get sent by NPCs.
+
+## OnCameraTarget - 168
+> **Parameters:** UINT16 PlayerTarget, UINT16 VehicleTarget, UINT16 ObjectTarget, UINT16 ActorTarget
+
+>**Additional Information:** This will be sent when an entity is in view of the camera. Multiple things can be shown at the same time. If something is not in view, the target will be 65535.

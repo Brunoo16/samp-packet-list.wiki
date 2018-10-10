@@ -54,7 +54,7 @@
 ### Packet Information
 
 * [Packet List](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List)
-  * [Incoming Packets](https://github.com/BrunoBM16/samp-rpc-list/wiki/RPC-List#incoming-packets)
+  * [Incoming Packets](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#incoming-packets)
      * [ID_ONFOOT_SYNC](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_onfoot_sync---id-207)
      * [ID_DRIVER_SYNC](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_driver_sync---id-200)
      * [ID_PASSENGER_SYNC](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_passenger_sync---id-211)

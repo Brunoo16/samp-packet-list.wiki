@@ -65,3 +65,4 @@
      * [ID_RCON_COMMAND](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_rcon_command---id-201)
      * [ID_WEAPONS_UPDATE](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_weapons_update---id-204)
      * [ID_STATS_UPDATE](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#id_stats_update---id-205)
+  * [Outcoming Packets](https://github.com/BrunoBM16/samp-rpc-list/wiki/Packet-List#outcoming-packets)

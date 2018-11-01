@@ -1,5 +1,29 @@
 # Incoming Packets
 
+* ### ID_CONNECTION_REQUEST - ID: 12
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_AUTH_KEY - ID: 13
+> **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key
+
+* ### ID_NO_FREE_INCOMING_CONNECTIONS - ID: 32
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_DISCONNECTION_NOTIFICATION - ID: 33
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_CONNECTION_LOST - ID: 34
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 35
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_CONNECTION_ATTEMPT_FAILED - ID: 36
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_MODIFIED_PACKET - ID: 39
+> **Parameters:** UINT8 Packet_ID
+
 * ### ID_ONFOOT_SYNC - ID: 207
 > **Parameters:** UINT8 Packet_ID, UINT16 lrKey, UINT16 udKey, UINT16 keys, float X, float Y, float Z, float quat_w, float quat_x, float quat_y, float quat_z, UINT8 health, UINT8 armour, 2_BITS additional_key, 6_BITS weapon_id, UINT8 special_action, float velocity_x, float velocity_y, float velocity_z, float surfing_offsets_x, float surfing_offsets_y, float surfing_offsets_z, UINT16 surfing_vehicle_id, INT16 animation_id, INT16 animation_flags
 
@@ -29,3 +53,5 @@
 
 * ### ID_STATS_UPDATE - ID: 205
 > **Parameters:** UINT8 Packet_ID, INT32 money, INT32 drunk_level
+
+# Outgoing Packets

@@ -2,7 +2,7 @@
 
 * [Main page](https://github.com/BrunoBM16/samp-packet-list/wiki)
 
-### Information
+### RPC Information
 
 * [RPC List](https://github.com/BrunoBM16/samp-packet-list/wiki/RPC-List)
   * [Outgoing RPCs](https://github.com/BrunoBM16/samp-packet-list/wiki/RPC-List#outgoing-rpcs)

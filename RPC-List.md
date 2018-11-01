@@ -415,7 +415,7 @@
 ## GiveTakeDamage - 115
 > **Parameters:** bool bGiveOrTake, UINT16 wPlayerID, float damage_amount, UINT32 dWeaponID, UINT32 dBodypart
 
->**Additional Information:** if bGiveOrTake is 0, wPlayerID will receive the damage. If bGiveOrTake is 1, wPlayerID will send the damage.
+>**Additional Information:** if bGiveOrTake is false, wPlayerID will receive the damage. If bGiveOrTake is true, wPlayerID will send the damage.
 
 ## ClickMap - 119
 > **Parameters:** float X, float Y, float Z

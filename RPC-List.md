@@ -1,4 +1,4 @@
-# Outcoming RPCs
+# Outgoing RPCs
 
 ## Actors
 

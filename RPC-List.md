@@ -455,6 +455,6 @@
 >**Additional Information:** this RPC will only get sent by NPCs.
 
 ## OnCameraTarget - 168
-> **Parameters:** UINT16 PlayerTarget, UINT16 VehicleTarget, UINT16 ObjectTarget, UINT16 ActorTarget
+> **Parameters:** UINT16 ObjectTarget, UINT16 VehicleTarget, UINT16 PlayerTarget, UINT16 ActorTarget
 
 >**Additional Information:** This will be sent when an entity is in view of the camera. Multiple things can be shown at the same time. If something is not in view, the target will be 65535.

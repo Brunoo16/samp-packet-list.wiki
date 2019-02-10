@@ -395,7 +395,7 @@
 > **Parameters:** No parameters.
 
 ## SendChatMessage - 101
-> **Parameters:** UINT32 length, char[] ChatMessage
+> **Parameters:** UINT8 length, char[] ChatMessage
 
 ## InteriorChangeNotification - 118
 > **Parameters:** UINT8 bInteriorID

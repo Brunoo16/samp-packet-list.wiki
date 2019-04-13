@@ -3,7 +3,7 @@
 ## Actors
 
 * ### ShowActor - ID: 171
-> **Parameters:** UINT16 wActorID, UINT32 SkinID, float X, float Y, float Z, float Angle, float Health 
+> **Parameters:** UINT16 wActorID, UINT32 SkinID, float X, float Y, float Z, float Angle, float Health, bool Invulnerable
 
 * ### HideActor - ID: 172
 > **Parameters:** UINT16 wActorID

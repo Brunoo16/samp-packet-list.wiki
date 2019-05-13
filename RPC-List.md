@@ -343,7 +343,7 @@
 > **Parameters:** UINT16 wVehicleID, UINT8 bInteriorID
 
 * ### PutPlayerInVehicle - ID: 70
-> **Parameters:** UINT32 dVehicleID, UINT8 bSeatID
+> **Parameters:** UINT16 wVehicleID, UINT8 bSeatID
 
 * ### RemovePlayerFromVehicle - ID: 71
 > **Parameters:** There are no parameters, just send this RPC to the player you wish to remove from a vehicle.

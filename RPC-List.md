@@ -336,6 +336,12 @@
 
 ## Vehicles
 
+* ### PlayerEnterVehicle - ID: 26
+> **Parameters:** UINT16 wPlayerID, UINT16 wVehicleID, UINT8 bIsPassenger
+
+* ### PlayerExitVehicle - ID: 154
+> **Parameters:** UINT16 wPlayerID, UINT16 wVehicleID
+
 * ### RemoveVehicleComponent - ID: 57
 > **Parameters:** UINT16 wVehicleID, UINT16 wComponentID
 

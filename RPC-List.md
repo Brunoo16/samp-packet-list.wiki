@@ -383,6 +383,12 @@
 * ### Update3DTextLabel - ID: 58
 > **Parameters:** UINT16 wLabelID
 
+## World Time
+* ### SetWorldTime - ID: 94
+> **Parameters:** UINT8 bHour
+
+>**Additional Information:** Pretty much the same as SetPlayerTime, except it only sets the hour, and not minutes.
+
 ## Targeting
 * ### SetTargeting - 170
 > **Parameters:**  bool bEnabled

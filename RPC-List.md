@@ -395,6 +395,9 @@
 
 # Incoming RPCs
 
+## UpdateVehicleDamageStatus - 106
+> **Parameters:** UINT16 wVehicleID, UINT32 panels, UINT32 doors, UINT8 lights, UINT8 tires
+
 ## EnterVehicle - 26
 > **Parameters:** UINT16 wVehicleID, UINT8 bIsPassenger
 

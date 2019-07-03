@@ -29,6 +29,7 @@
      * [World Time](https://github.com/BrunoBM16/samp-packet-list/wiki/RPC-List#world-time)
      * [Targeting](https://github.com/BrunoBM16/samp-packet-list/wiki/RPC-List#targeting)
   * [Incoming RPCs](https://github.com/BrunoBM16/samp-packet-list/wiki/RPC-List#incoming-rpcs)
+     * [UpdateVehicleDamageStatus](https://github.com/BrunoBM16/samp-packet-list/wiki/RPC-List#updatevehicledamagestatus---106)
      * [Enter Vehicle](https://github.com/BrunoBM16/samp-packet-list/wiki/RPC-List#entervehicle---26)
      * [Exit Vehicle](https://github.com/BrunoBM16/samp-packet-list/wiki/RPC-List#exitvehicle---154)
      * [Send Spawn](https://github.com/BrunoBM16/samp-packet-list/wiki/RPC-List#sendspawn---52)

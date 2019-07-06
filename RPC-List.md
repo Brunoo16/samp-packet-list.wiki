@@ -141,6 +141,9 @@
 
 ## Player
 
+* ### SetPlayerFacingAngle - ID: 19
+> **Parameters:** float angle
+
 * ### ServerQuit - ID: 138
 > **Parameters:** UINT16 wPlayerID, UINT8 reason
 

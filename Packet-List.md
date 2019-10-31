@@ -15,12 +15,6 @@
 * ### ID_CONNECTION_LOST - ID: 34
 > **Parameters:** UINT8 Packet_ID
 
-* ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 35
-> **Parameters:** UINT8 Packet_ID
-
-* ### ID_CONNECTION_ATTEMPT_FAILED - ID: 36
-> **Parameters:** UINT8 Packet_ID
-
 * ### ID_MODIFIED_PACKET - ID: 39
 > **Parameters:** UINT8 Packet_ID
 
@@ -55,3 +49,9 @@
 > **Parameters:** UINT8 Packet_ID, INT32 money, INT32 drunk_level
 
 # Outgoing Packets
+
+* ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 35
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_CONNECTION_ATTEMPT_FAILED - ID: 36
+> **Parameters:** UINT8 Packet_ID

@@ -425,7 +425,7 @@
 > **Parameters:** UINT32 length, char[] commandtext
 
 ## SendDialogResponse - 62
-> **Parameters:** UINT16 wDialogID, UINT8 bResponse, UINT16 wListItem, UINT8 bTextLength, char[] Text
+> **Parameters:** UINT16 wDialogID, UINT8 bResponse, INT16 wListItem, UINT8 bTextLength, char[] Text
 
 ## ClientCheckResponse - 103
 > **Parameters:** UINT8 type, UINT32 arg, UINT8 response

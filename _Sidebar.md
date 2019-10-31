@@ -75,3 +75,5 @@
      * [ID_WEAPONS_UPDATE](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_weapons_update---id-204)
      * [ID_STATS_UPDATE](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_stats_update---id-205)
   * [Outgoing Packets](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#outgoing-packets)
+     * [ID_CONNECTION_REQUEST_ACCEPTED](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_connection_request_accepted---id-35)
+     * [ID_CONNECTION_ATTEMPT_FAILED](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_connection_attempt_failed---id-36)

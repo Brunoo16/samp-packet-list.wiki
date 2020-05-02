@@ -152,7 +152,7 @@
 * ### ServerJoin - ID: 137
 > **Parameters:** UINT16 wPlayerID, INT32 UnknownParameter, UINT8 isNPC, UINT8 PlayerNameLength, char[] PlayerName
 
->**Additional Information:** reasons: Keep the unknown parameter as 0.
+>**Additional Information:** Keep the unknown parameter as 0.
 
 * ### UpdateScoresAndPings - ID: 155
 > **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping
@@ -167,7 +167,9 @@
 > **Parameters:** UINT16 wPlayerID
 
 * ### SetPlayerName - ID: 11
-> **Parameters:** UINT16 wPlayerID, UINT8 NameLength, char[] Name 
+> **Parameters:** UINT16 wPlayerID, UINT8 NameLength, char[] Name, UINT8 UnknownParameter
+
+>**Additional Information:** Keep the unknown parameter as 1.
 
 * ### SetPlayerPos - ID: 12
 > **Parameters:** float x, float y, float z

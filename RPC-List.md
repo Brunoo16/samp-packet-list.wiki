@@ -33,7 +33,7 @@
 ## Chat Bubble
 
 * ### ChatBubble - ID: 59
-> **Parameters:** UINT32 playerid, UINT32 color, float drawDistance, UINT32 expiretime, UINT8 textLength, char text[]
+> **Parameters:** UINT16 playerid, UINT32 color, float drawDistance, UINT32 expiretime, UINT8 textLength, char text[]
 
 ## Checkpoints
 
@@ -202,7 +202,7 @@
 >**Additional Information:** moveable must be 1 to enable and 0 to disable.
 
 * ### TogglePlayerSpectating - ID: 124
-> **Parameters:** UINT8 spectating
+> **Parameters:** UINT32 spectating
 
 >**Additional Information:** spectating must be 1 to enable and 0 to disable.
 
@@ -433,7 +433,7 @@
 ## GiveTakeDamage - 115
 > **Parameters:** bool bGiveOrTake, UINT16 wPlayerID, float damage_amount, UINT32 dWeaponID, UINT32 dBodypart
 
->**Additional Information:** if bGiveOrTake is false, wPlayerID will receive the damage. If bGiveOrTake is true, wPlayerID will send the damage.
+>**Additional Information:** if bGiveOrTake is true, wPlayerID will receive the damage. If bGiveOrTake is false, wPlayerID will send the damage.
 
 ## ClickMap - 119
 > **Parameters:** float X, float Y, float Z

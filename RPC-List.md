@@ -145,7 +145,7 @@
 > **Parameters:** float angle
 
 * ### ServerJoin - ID: 137
-> **Parameters:** UINT16 wPlayerID, INT32 UnknownParameter, UINT8 isNPC, UINT8 PlayerNameLength, char[] PlayerName
+> **Parameters:** UINT16 wPlayerID, INT32 unknown, UINT8 isNPC, UINT8 PlayerNameLength, char[] PlayerName
 
 >**Additional Information:** Keep the unknown parameter as 0.
 
@@ -167,7 +167,7 @@
 > **Parameters:** UINT16 wPlayerID
 
 * ### SetPlayerName - ID: 11
-> **Parameters:** UINT16 wPlayerID, UINT8 NameLength, char[] Name, UINT8 UnknownParameter
+> **Parameters:** UINT16 wPlayerID, UINT8 NameLength, char[] Name, UINT8 unknown
 
 >**Additional Information:** Keep the unknown parameter as 1.
 

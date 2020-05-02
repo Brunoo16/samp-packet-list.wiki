@@ -181,7 +181,7 @@
 > **Parameters:** UINT16 wPlayerID, UINT32 dSkillID, UINT16 wLevel
 
 * ### SetPlayerSkin - ID: 153
-> **Parameters:** UINT16 wPlayerID, UINT32 dSkinID
+> **Parameters:** UINT32 wPlayerID, UINT32 dSkinID
 
 * ### SetPlayerTime - ID: 29
 > **Parameters:** UINT8 bHour, UINT8 bSecond

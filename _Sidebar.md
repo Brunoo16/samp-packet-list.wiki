@@ -72,6 +72,7 @@
      * [ID_UNOCCUPIED_SYNC](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_unoccupied_sync---id-209)
      * [ID_TRAILER_SYNC](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_trailer_sync---id-210)
      * [ID_PASSENGER_SYNC](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_passenger_sync---id-211)
+     * [ID_SPECTATING_SYNC](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_spectating_sync---id-212)
   * [Outgoing Packets](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#outgoing-packets)
      * [ID_CONNECTION_REQUEST_ACCEPTED](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_connection_request_accepted---id-35)
      * [ID_CONNECTION_ATTEMPT_FAILED](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_connection_attempt_failed---id-36)

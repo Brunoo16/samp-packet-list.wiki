@@ -53,6 +53,9 @@
 * ### ID_PASSENGER_SYNC - ID: 211
 > **Parameters:** UINT8 Packet_ID, UINT16 vehicle_id, 2_BITS drive_by, 6_BITS seat_id, 2_BITS additional_key, 6_BITS weapon_id, UINT8 health, UINT8 armour, UINT16 lrkey, UINT16 udkey, UINT16 keys, float X, float Y, float Z
 
+* ### ID_SPECTATING_SYNC - ID: 212
+> **Parameters:** UINT8 Packet_ID, UINT16 lrkey, UINT16 udkey, UINT16 keys, float X, float Y, float Z
+
 # Outgoing Packets
 
 * ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 35

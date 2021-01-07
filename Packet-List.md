@@ -6,15 +6,6 @@
 * ### ID_AUTH_KEY - ID: 13
 > **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key
 
-* ### ID_NO_FREE_INCOMING_CONNECTIONS - ID: 32
-> **Parameters:** UINT8 Packet_ID
-
-* ### ID_DISCONNECTION_NOTIFICATION - ID: 33
-> **Parameters:** UINT8 Packet_ID
-
-* ### ID_CONNECTION_LOST - ID: 34
-> **Parameters:** UINT8 Packet_ID
-
 * ### ID_MODIFIED_PACKET - ID: 39
 > **Parameters:** UINT8 Packet_ID
 
@@ -57,6 +48,15 @@
 > **Parameters:** UINT8 Packet_ID, UINT16 lrkey, UINT16 udkey, UINT16 keys, float X, float Y, float Z
 
 # Outgoing Packets
+
+* ### ID_NO_FREE_INCOMING_CONNECTIONS - ID: 32
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_DISCONNECTION_NOTIFICATION - ID: 33
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_CONNECTION_LOST - ID: 34
+> **Parameters:** UINT8 Packet_ID
 
 * ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 35
 > **Parameters:** UINT8 Packet_ID

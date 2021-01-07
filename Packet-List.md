@@ -60,3 +60,6 @@
 
 * ### ID_CONNECTION_ATTEMPT_FAILED - ID: 36
 > **Parameters:** UINT8 Packet_ID
+
+* ### ID_MODIFIED_PACKET - ID: 39
+> **Parameters:** UINT8 Packet_ID

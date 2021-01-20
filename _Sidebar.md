@@ -58,6 +58,7 @@
   * [Incoming Packets](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#incoming-packets)
      * [ID_CONNECTION_REQUEST](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_connection_request---id-12)
      * [ID_AUTH_KEY](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_auth_key---id-13)
+     * [ID_MODIFIED_PACKET](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_modified_packet---id-39)
      * [ID_DRIVER_SYNC](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_driver_sync---id-200)
      * [ID_RCON_COMMAND](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_rcon_command---id-201)
      * [ID_AIM_SYNC](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_aim_sync---id-203)
@@ -75,4 +76,3 @@
      * [ID_CONNECTION_LOST](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_connection_lost---id-34)
      * [ID_CONNECTION_REQUEST_ACCEPTED](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_connection_request_accepted---id-35)
      * [ID_CONNECTION_ATTEMPT_FAILED](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_connection_attempt_failed---id-36)
-     * [ID_MODIFIED_PACKET](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_modified_packet---id-39)

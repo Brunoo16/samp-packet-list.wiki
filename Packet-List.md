@@ -1,12 +1,12 @@
 # Incoming Packets
 
-* ### ID_CONNECTION_REQUEST - ID: 12
+* ### ID_CONNECTION_REQUEST - ID: 11
 > **Parameters:** UINT8 Packet_ID
 
-* ### ID_AUTH_KEY - ID: 13
+* ### ID_AUTH_KEY - ID: 12
 > **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key
 
-* ### ID_MODIFIED_PACKET - ID: 39
+* ### ID_MODIFIED_PACKET - ID: 38
 > **Parameters:** UINT8 Packet_ID
 
 * ### ID_DRIVER_SYNC - ID: 200
@@ -49,17 +49,17 @@
 
 # Outgoing Packets
 
-* ### ID_NO_FREE_INCOMING_CONNECTIONS - ID: 32
+* ### ID_NO_FREE_INCOMING_CONNECTIONS - ID: 31
 > **Parameters:** UINT8 Packet_ID
 
-* ### ID_DISCONNECTION_NOTIFICATION - ID: 33
+* ### ID_DISCONNECTION_NOTIFICATION - ID: 32
 > **Parameters:** UINT8 Packet_ID
 
-* ### ID_CONNECTION_LOST - ID: 34
+* ### ID_CONNECTION_LOST - ID: 33
 > **Parameters:** UINT8 Packet_ID
 
-* ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 35
+* ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 34
 > **Parameters:** UINT8 Packet_ID
 
-* ### ID_CONNECTION_ATTEMPT_FAILED - ID: 36
+* ### ID_CONNECTION_ATTEMPT_FAILED - ID: 35
 > **Parameters:** UINT8 Packet_ID

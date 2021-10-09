@@ -63,3 +63,8 @@
 
 * ### ID_CONNECTION_ATTEMPT_FAILED - ID: 35
 > **Parameters:** UINT8 Packet_ID
+
+* ### ID_MARKERS_SYNC - ID: 208
+> **Parameters:** UINT8 Packet_ID, INT32 number_of_players, UINT16 player_ID, bool is_active, INT16 X, INT16 Y, INT16 Z
+
+>**Additional Information:** player_ID, is_active, X, Y and Z are duplicated a few times according to the value in number_of_players, for each player in the order.

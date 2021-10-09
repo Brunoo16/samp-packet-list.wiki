@@ -49,9 +49,6 @@
 
 # Outgoing Packets
 
-* ### ID_AUTH_KEY - ID: 12
-> **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key
-
 * ### ID_NO_FREE_INCOMING_CONNECTIONS - ID: 31
 > **Parameters:** UINT8 Packet_ID
 
@@ -72,8 +69,3 @@
 
 * ### ID_INVALID_PASSWORD - ID: 37
 > **Parameters:** UINT8 Packet_ID
-
-* ### ID_MARKERS_SYNC - ID: 208
-> **Parameters:** UINT8 Packet_ID, INT32 number_of_players, UINT16 player_ID, bool is_active, INT16 X, INT16 Y, INT16 Z
-
->**Additional Information:** player_ID, is_active, X, Y and Z are repeated several times depending on the value in number_of_players, for each player in the list.

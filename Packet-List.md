@@ -64,6 +64,9 @@
 * ### ID_CONNECTION_ATTEMPT_FAILED - ID: 35
 > **Parameters:** UINT8 Packet_ID
 
+* ### ID_CONNECTION_BANNED - ID: 36
+> **Parameters:** UINT8 Packet_ID
+
 * ### ID_INVALID_PASSWORD - ID: 37
 > **Parameters:** UINT8 Packet_ID
 

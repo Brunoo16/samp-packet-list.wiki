@@ -6,8 +6,6 @@
 * ### ID_AUTH_KEY - ID: 12
 > **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key
 
->**Additional Information:** This packet responds with an authentication key.
-
 * ### ID_MODIFIED_PACKET - ID: 38
 > **Parameters:** UINT8 Packet_ID
 
@@ -53,8 +51,6 @@
 
 * ### ID_AUTH_KEY - ID: 12
 > **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key
-
->**Additional Information:** This packet request an authentication key.
 
 * ### ID_NO_FREE_INCOMING_CONNECTIONS - ID: 31
 > **Parameters:** UINT8 Packet_ID

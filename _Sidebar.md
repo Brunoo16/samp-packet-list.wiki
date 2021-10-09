@@ -76,3 +76,5 @@
      * [ID_CONNECTION_LOST](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_connection_lost---id-33)
      * [ID_CONNECTION_REQUEST_ACCEPTED](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_connection_request_accepted---id-34)
      * [ID_CONNECTION_ATTEMPT_FAILED](https://github.com/BrunoBM16/samp-packet-list/wiki/Packet-List#id_connection_attempt_failed---id-35)
+     * [ID_CONNECTION_BANNED](https://github.com/Brunoo16/samp-packet-list/wiki/Packet-List#id_connection_banned---id-36)
+     * [ID_INVALID_PASSWORD](https://github.com/Brunoo16/samp-packet-list/wiki/Packet-List#id_invalid_password---id-37)

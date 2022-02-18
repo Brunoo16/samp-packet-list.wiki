@@ -167,9 +167,9 @@
 > **Parameters:** UINT16 wPlayerID
 
 * ### SetPlayerName - ID: 11
-> **Parameters:** UINT16 wPlayerID, UINT8 NameLength, char[] Name, UINT8 unknown
+> **Parameters:** UINT16 wPlayerID, UINT8 NameLength, char[] Name, UINT8 bSuccess
 
->**Additional Information:** Keep the unknown parameter as 1.
+>**Additional Information:** Keep the bSuccess parameter as 1.
 
 * ### SetPlayerPos - ID: 12
 > **Parameters:** float x, float y, float z
@@ -258,7 +258,7 @@
 > **Parameters:** UINT32 dWeaponID
 
 * ### WorldPlayerAdd - ID: 32
-> **Parameters:** UINT16 wPlayerID, uint8 team, UINT32 dSkinId, float PosX, float PosY, float PosZ, float facing_angle, UINT32 player_color, uint8 fighting_style
+> **Parameters:** UINT16 wPlayerID, UINT8 team, UINT32 dSkinId, float PosX, float PosY, float PosZ, float facing_angle, UINT32 player_color, UINT8 fighting_style
 
 * ### WorldPlayerRemove - ID: 163
 > **Parameters:** UINT16 wPlayerID

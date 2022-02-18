@@ -169,7 +169,7 @@
 * ### SetPlayerName - ID: 11
 > **Parameters:** UINT16 wPlayerID, UINT8 NameLength, char[] Name, UINT8 bSuccess
 
->**Additional Information:** Keep the bSuccess parameter as 1.
+>**Additional Information:** Keep bSuccess parameter as 1.
 
 * ### SetPlayerPos - ID: 12
 > **Parameters:** float x, float y, float z

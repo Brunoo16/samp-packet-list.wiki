@@ -145,9 +145,9 @@
 > **Parameters:** float angle
 
 * ### ServerJoin - ID: 137
-> **Parameters:** UINT16 wPlayerID, INT32 unknown, UINT8 isNPC, UINT8 PlayerNameLength, char[] PlayerName
+> **Parameters:** UINT16 wPlayerID, UINT32 dColor, UINT8 isNPC, UINT8 PlayerNameLength, char[] PlayerName
 
->**Additional Information:** Keep the unknown parameter as 0.
+>**Additional Information:** Keep the dColor parameter as 0.
 
 * ### ServerQuit - ID: 138
 > **Parameters:** UINT16 wPlayerID, UINT8 reason

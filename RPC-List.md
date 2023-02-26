@@ -158,7 +158,7 @@
 >**Additional Information:** reasons: 0 = Timeout, 1 = Quit, 2 = Kick/Ban.
 
 * ### InitGame - ID: 139
-> **Parameters:** bool bZoneNames, bool bUseCJWalk, bool bAllowWeapons, bool bLimitGlobalChatRadius, float fGlobalChatRadius, bool bStuntBonus, float fNameTagDistance, bool bDisableEnterExits, bool bNameTagLOS, bool bManualVehEngineAndLights, UINT32 wSpawnsAvailable, UINT16 wPlayerID, bool bShowNameTags, UINT32 dShowPlayerMarkers, UINT8 bWorldTime, UINT8 bWeather, float fGravity, bool bLanMode, UINT32 dDeathDropMoney, bool bInstagib, UINT32 dOnfootRate, UINT32 dInCarRate, UINT32 dWeaponRate, UINT32 dMultiplier, UINT32 dLagCompMode, UINT8 length, char[] HostName, UINT8[212] bVehicleModels, UINT32 dVehicleFriendlyFire
+> **Parameters:** bool bZoneNames, bool bUseCJWalk, bool bAllowWeapons, bool bLimitGlobalChatRadius, float fGlobalChatRadius, bool bStuntBonus, float fNameTagDistance, bool bDisableEnterExits, bool bNameTagLOS, bool bManualVehEngineAndLights, UINT32 wSpawnsAvailable, UINT16 wPlayerID, bool bShowNameTags, UINT32 dShowPlayerMarkers, UINT8 bWorldTime, UINT8 bWeather, float fGravity, bool bLanMode, UINT32 dDeathDropMoney, bool bInstagib, UINT32 dOnfootRate, UINT32 dInCarRate, UINT32 dWeaponRate, UINT32 dMultiplier, UINT32 dLagCompMode, UINT8 length, char[] HostName, UINT8 bVehicleModels, UINT32 dVehicleFriendlyFire
 
 >**Additional Information:** bVehicleModels is an array of used vehicle models with size 212 (0 to 211).
 
@@ -269,7 +269,7 @@
 > **Parameters:** UINT32 dWeaponID
 
 * ### WorldPlayerAdd - ID: 32
-> **Parameters:** UINT16 wPlayerID, UINT8 team, UINT32 dSkinId, float PosX, float PosY, float PosZ, float facing_angle, UINT32 player_color, UINT8 fighting_style, UINT16[11] wSkillLevel
+> **Parameters:** UINT16 wPlayerID, UINT8 team, UINT32 dSkinId, float PosX, float PosY, float PosZ, float facing_angle, UINT32 player_color, UINT8 fighting_style, UINT16 wSkillLevel
 
 >**Additional Information:** wSkillLevel is an array of weapon skill levels with size 11 (0 to 10).
 
@@ -431,6 +431,9 @@
 
 # Incoming RPCs
 
+## VehicleDestroyed - 136
+> **Parameters:** UINT16 wVehicleID
+
 ## UpdateVehicleDamageStatus - 106
 > **Parameters:** UINT16 wVehicleID, UINT32 panels, UINT32 doors, UINT8 lights, UINT8 tires
 
@@ -457,6 +460,9 @@
 ## SendCommand - 50
 > **Parameters:** UINT32 length, char[] commandtext
 
+## ClickPlayer - 23
+> **Parameters:** UINT16 clickedplayer, UINT8 source
+
 ## SendDialogResponse - 62
 > **Parameters:** UINT16 wDialogID, UINT8 bResponse, INT16 wListItem, UINT8 bTextLength, char[] Text
 
@@ -482,6 +488,9 @@
 
 ## OnPlayerExitedMenu - 140
 > **Parameters:** No parameters.
+
+## OnPlayerSelectTextDraw - ID: 83
+> **Parameters:** UINT16 clickedid
 
 ## OnPlayerPickupPickup - 131
 > **Parameters:** UINT32 dPickupID

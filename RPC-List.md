@@ -116,6 +116,9 @@
 * ### AttachObjectToPlayer - ID: 75
 > **Parameters:** UINT16 wObjectID, UINT16 wPlayerID, float x, float y, float z, float Rotx, float Roty, float Rotz
 
+* ### AttachCameraToObject - ID: 81
+> **Parameters:** UINT16 wObjectID
+
 * ### SelectObject - ID: 27
 > **Parameters:** UINT16 wObjectID
 
@@ -189,7 +192,7 @@
 > **Parameters:** UINT32 wPlayerID, UINT32 dSkinID
 
 * ### SetPlayerTime - ID: 29
-> **Parameters:** UINT8 bHour, UINT8 bSecond
+> **Parameters:** UINT8 bHour, UINT8 bMinute
 
 * ### SetPlayerSpecialAction - ID: 88
 > **Parameters:** UINT8 bActionID
@@ -225,7 +228,7 @@
 > **Parameters:** UINT32 soundid, float x, float y, float z
 
 * ### GivePlayerMoney - ID: 18
-> **Parameters:** UINT32 dMoney
+> **Parameters:** INT32 dMoney
 
 * ### ResetPlayerMoney - ID: 20
 > **Parameters:** There are no parameters, just send this RPC to the player you wish to reset the money.
@@ -240,6 +243,9 @@
 > **Parameters:** UINT8 UrlLength, char[] Url, float x, float y, float z, float radius, UINT8 UsePos
 
 >**Additional Information:** UINT8 UsePos must be 1 if you want the sound to play at the position it was set, otherwise send it as 0.
+
+* ### PlayCrimeReport - ID: 112
+> **Parameters:** UINT16 suspectId, UINT32 inVehicle, UINT32 vehicleModel, UINT32 vehicleColor, UINT32 crime, float x, float y, float z
 
 * ### StopAudioStream - ID: 42
 > **Parameters:** There are no parameters, just send this RPC to the player you wish to stop the audio stream for.
@@ -270,8 +276,11 @@
 * ### WorldPlayerRemove - ID: 163
 > **Parameters:** UINT16 wPlayerID
 
+* ### InterpolateCamera - ID: 82
+> **Parameters:** bool bPosSet, float fromPosX, float fromPosY, float fromPosZ, float toPosX, float toPosY, float toPosZ, UINT32 time, UINT8 cutType
+
 * ### CreateExplosion - ID: 79
-> **Parameters:** float X, float Y, float Z, UINT16 wType, float radius
+> **Parameters:** float X, float Y, float Z, UINT32 wType, float radius
 
 * ### SendDeathMessage - ID: 55
 > **Parameters:** UINT16 wKillerID, UINT16 wPlayerID, UINT8 reason
@@ -281,6 +290,9 @@
 
 * ### SendClientMessage - ID: 93
 > **Parameters:** UINT32 dColor, UINT32 dMessageLength, char[] Message
+
+* ### SetPlayerShopName - ID: 33
+> **Parameters:** UINT32 length, char[] Name
 
 * ### SetPlayerDrunkLevel - ID: 35
 > **Parameters:** UINT32 dDrunkLevel

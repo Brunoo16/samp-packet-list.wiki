@@ -276,6 +276,9 @@
 * ### SendDeathMessage - ID: 55
 > **Parameters:** UINT16 wKillerID, UINT16 wPlayerID, UINT8 reason
 
+* ### SendGameTimeUpdate - ID: 60
+> **Parameters:** INT32 time
+
 * ### SendClientMessage - ID: 93
 > **Parameters:** UINT32 dColor, UINT32 dMessageLength, char[] Message
 

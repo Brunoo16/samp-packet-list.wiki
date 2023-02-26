@@ -9,7 +9,7 @@
 > **Parameters:** UINT16 wActorID
 
 * ### ApplyActorAnimation - ID: 173
-> **Parameters:** UINT16 wActorID, UINT8 AnimLibLength, char AnimLib[], UINT8 AnimNameLength, char AnimName[], float fDelta, bool loop, bool lockx, bool locky, bool freeze, UINT32 time
+> **Parameters:** UINT16 wActorID, UINT8 AnimLibLength, char[] AnimLib, UINT8 AnimNameLength, char[] AnimName, float fDelta, bool loop, bool lockx, bool locky, bool freeze, UINT32 time
 
 * ### ClearActorAnimation - ID: 174
 > **Parameters:** UINT16 wActorID
@@ -33,7 +33,7 @@
 ## Chat Bubble
 
 * ### ChatBubble - ID: 59
-> **Parameters:** UINT16 playerid, UINT32 color, float drawDistance, UINT32 expiretime, UINT8 textLength, char text[]
+> **Parameters:** UINT16 playerid, UINT32 color, float drawDistance, UINT32 expiretime, UINT8 textLength, char[] text
 
 ## Checkpoints
 
@@ -71,7 +71,7 @@
 ## Game Text
 
 * ### ShowGameText - ID: 73
-> **Parameters:** UINT32 dStyle, UINT32 dTime, UINT32 dMessageLength, char Message[]
+> **Parameters:** UINT32 dStyle, UINT32 dTime, UINT32 dMessageLength, char[] Message
 
 ## Gravity
 
@@ -107,9 +107,9 @@
 >**Additional Information:** This RPC has multiple usages, such as determining if the object is attached to a vehicle or object. If you don't want this object to be attached to an object or vehicle, just make sure the parameters "attachedVehicle" or "attachedObject" have the value -1.
 
 * ### SetPlayerObjectMaterial(Text)- ID: 84
-> **Parameters For Material:** UINT16 wObjectID, UINT8 MaterialType, UINT8 MaterialID, UINT16 ModelID, UINT8 libraryNameLength, char libraryName[], UINT8 textureNameLength, char textureName[], UINT32 color
+> **Parameters For Material:** UINT16 wObjectID, UINT8 MaterialType, UINT8 MaterialID, UINT16 ModelID, UINT8 libraryNameLength, char[] libraryName, UINT8 textureNameLength, char[] textureName, UINT32 color
 
-> **Parameters For MaterialText:** UINT16 wObjectID, UINT8 MaterialType, UINT8 MaterialID, UINT8 MaterialSize, UINT8 fontNameLength, char fontName[], UINT8 FontSize, UINT8 Bold, UNIT32 FontColor, UNIT32 BackgroundColor, UNIT8 Align, CSTRING text[2048]
+> **Parameters For MaterialText:** UINT16 wObjectID, UINT8 MaterialType, UINT8 MaterialID, UINT8 MaterialSize, UINT8 fontNameLength, char[] fontName, UINT8 FontSize, UINT8 Bold, UNIT32 FontColor, UNIT32 BackgroundColor, UNIT8 Align, CSTRING text[2048]
 
 >**Additional Information:** Incognito's Streamer plugin uses this RPC, too. This RPC has multiple usages, you have to check for MaterialType to see if it's SetPlayerObjectMaterial or SetPlayerObjectMaterialText.
 
@@ -154,11 +154,16 @@
 
 >**Additional Information:** reasons: 0 = Timeout, 1 = Quit, 2 = Kick/Ban.
 
+* ### InitGame - ID: 139
+> **Parameters:** bool bZoneNames, bool bUseCJWalk, bool bAllowWeapons, bool bLimitGlobalChatRadius, float fGlobalChatRadius, bool bStuntBonus, float fNameTagDistance, bool bDisableEnterExits, bool bNameTagLOS, bool bManualVehEngineAndLights, UINT32 wSpawnsAvailable, UINT16 wPlayerID, bool bShowNameTags, UINT32 dShowPlayerMarkers, UINT8 bWorldTime, UINT8 bWeather, float fGravity, bool bLanMode, UINT32 dDeathDropMoney, bool bInstagib, UINT32 dOnfootRate, UINT32 dInCarRate, UINT32 dWeaponRate, UINT32 dMultiplier, UINT32 dLagCompMode, UINT8 length, char[] HostName, UINT8[212] bVehicleModels, UINT32 dVehicleFriendlyFire
+
+>**Additional Information:** bVehicleModels is an array of used vehicle models with size 212 (0 to 211).
+
 * ### UpdateScoresAndPings - ID: 155
 > **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping
 
 * ### ApplyPlayerAnimation - ID: 86
-> **Parameters:** UINT16 wPlayerID, UINT8 AnimLibLength, char AnimLib[], UINT8 AnimNameLength, char AnimName[], float fDelta, bool loop, bool lockx, bool locky, bool freeze, UINT32 dTime
+> **Parameters:** UINT16 wPlayerID, UINT8 AnimLibLength, char[] AnimLib, UINT8 AnimNameLength, char[] AnimName, float fDelta, bool loop, bool lockx, bool locky, bool freeze, UINT32 dTime
 
 * ### ClearPlayerAnimation - ID: 87
 > **Parameters:** UINT16 wPlayerID
@@ -476,12 +481,12 @@
 > **Parameters:** No parameters.
 
 ## ClientJoin - 25
-> **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char NickName[], UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char auth_key[], UINT8 iClientVerLen, char ClientVersion[], UINT32 unknown
+> **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char[] auth_key, UINT8 iClientVerLen, char[] ClientVersion, UINT32 unknown
 
 >**Additional Information:** unknown parameter is always sent as 1 from the official client, while other client implementations don't do this (they don't send it at all so it's 0).
 
 ## NPCJoin - 54
-> **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char NickName[], UINT32 uiClientChallengeResponse
+> **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse
 
 >**Additional Information:** this RPC will only get sent by NPCs.
 

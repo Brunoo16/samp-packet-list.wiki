@@ -324,10 +324,10 @@
 ## Spawn Info
 
 * ### SetSpawnInfo - ID: 68
-> **Parameters:** UINT8 byteTeam, INT32 iSkin, UINT8 unused, float X, float Y, float Z, FLOAT fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
+> **Parameters:** UINT8 byteTeam, INT32 iSkin, UINT8 unused, float X, float Y, float Z, float fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
 
 * ### RequestClass - ID: 128
-> **Parameters:** UINT8 bRequestOutcome, UINT8 byteTeam, INT32 iSkin, UINT8 unused, float X, float Y, float Z, FLOAT fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
+> **Parameters:** UINT8 bRequestOutcome, UINT8 byteTeam, INT32 iSkin, UINT8 unused, float X, float Y, float Z, float fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
 
 >**Additional Information:** if bRequestOutcome is false, it means the ClassID recieved was invalid, and the rest of the Bitstream is empty. The data after bRequestOutcome is identical to the one of SetSpawnInfo.
 
@@ -520,3 +520,6 @@
 > **Parameters:** UINT16 ObjectTarget, UINT16 VehicleTarget, UINT16 PlayerTarget, UINT16 ActorTarget
 
 >**Additional Information:** This will be sent when an entity is in view of the camera. Multiple things can be shown at the same time. If something is not in view, the target will be 65535.
+
+## ScmEvent - 96
+> **Parameters:** UINT16 wVehicleID, UINT32 param2, UINT32 param3, UINT32 eventType

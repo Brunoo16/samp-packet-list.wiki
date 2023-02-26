@@ -263,7 +263,9 @@
 > **Parameters:** UINT32 dWeaponID
 
 * ### WorldPlayerAdd - ID: 32
-> **Parameters:** UINT16 wPlayerID, UINT8 team, UINT32 dSkinId, float PosX, float PosY, float PosZ, float facing_angle, UINT32 player_color, UINT8 fighting_style
+> **Parameters:** UINT16 wPlayerID, UINT8 team, UINT32 dSkinId, float PosX, float PosY, float PosZ, float facing_angle, UINT32 player_color, UINT8 fighting_style, UINT16[11] wSkillLevel
+
+>**Additional Information:** wSkillLevel is an array of weapon skill levels with size 11 (0 to 10).
 
 * ### WorldPlayerRemove - ID: 163
 > **Parameters:** UINT16 wPlayerID

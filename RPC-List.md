@@ -486,9 +486,9 @@
 > **Parameters:** No parameters.
 
 ## ClientJoin - 25
-> **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char[] auth_key, UINT8 iClientVerLen, char[] ClientVersion, UINT32 unknown
+> **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char[] auth_key, UINT8 iClientVerLen, char[] ClientVersion, UINT32 uiClientChallengeResponse
 
->**Additional Information:** unknown parameter is always sent as 1 from the official client, while other client implementations don't do this (they don't send it at all so it's 0).
+>**Additional Information:** uiClientChallengeResponse parameter is duplicated by the official client at the end, while other client implementations don't do this (they don't send it at all so it's 0).
 
 ## NPCJoin - 54
 > **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse

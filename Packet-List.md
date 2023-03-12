@@ -18,7 +18,7 @@
 >- Uint16 + Uint16 Hydra thrust angle
 
 * ### ID_RCON_COMMAND - ID: 201
-> **Parameters:** UINT8 Packet_ID, UINT32 text_length, STRING cmd_text
+> **Parameters:** UINT8 Packet_ID, UINT32 text_length, char[] cmd_text
 
 * ### ID_AIM_SYNC - ID: 203
 > **Parameters:** UINT8 Packet_ID, UINT8 cam_mode, float cam_front_vec_x, float cam_front_vec_y, float cam_front_vec_z, float cam_pos_x, float cam_pos_y, float cam_pos_z, float aim_z, 2_BITS weapon_state, 6_BITS cam_zoom, UINT8 aspect_ratio

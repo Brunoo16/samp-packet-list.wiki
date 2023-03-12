@@ -1,0 +1,36 @@
+# Internal Packets
+This page contains packets which are internal for the raknet layer itself
+
+# Incoming Packets
+
+* ### ID_CONNECTION_REQUEST - ID: 11
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_AUTH_KEY - ID: 12
+> **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key
+
+* ### ID_MODIFIED_PACKET - ID: 38
+> **Parameters:** UINT8 Packet_ID
+
+# Outgoing Packets
+
+* ### ID_NO_FREE_INCOMING_CONNECTIONS - ID: 31
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_DISCONNECTION_NOTIFICATION - ID: 32
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_CONNECTION_LOST - ID: 33
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 34
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_CONNECTION_ATTEMPT_FAILED - ID: 35
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_CONNECTION_BANNED - ID: 36
+> **Parameters:** UINT8 Packet_ID
+
+* ### ID_INVALID_PASSWORD - ID: 37
+> **Parameters:** UINT8 Packet_ID

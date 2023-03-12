@@ -162,6 +162,11 @@
 
 >**Additional Information:** bVehicleModels is an array of used vehicle models with size 212 (0 to 211).
 
+* ### GameModeRestart - ID: 40
+> **Parameters:** There are no parameters, just send this RPC to the player you wish to reconnect.
+
+>**Additional Information:** This RPC reconnects a player to the server showing him "The server is restarting..." message.
+
 * ### UpdateScoresAndPings - ID: 155
 > **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping
 
@@ -295,7 +300,7 @@
 > **Parameters:** UINT32 length, char[] Name
 
 * ### SetPlayerDrunkLevel - ID: 35
-> **Parameters:** UINT32 dDrunkLevel
+> **Parameters:** INT32 dDrunkLevel
 
 * ### SetPlayerFightingStyle - ID: 89
 > **Parameters:** UINT16 wPlayerID, UINT8 fightstyle
@@ -396,6 +401,9 @@
 * ### SetVehicleNumberPlate - ID: 123
 > **Parameters:** UINT16 wVehicleID, UINT8 PlateLength, char[] PlateText
 
+* ### DisableVehicleCollisions - ID: 167
+> **Parameters:** bool disable
+
 * ### SetVehicleHealth - ID: 147
 > **Parameters:** UINT16 wVehicleID, float Health
 
@@ -467,7 +475,7 @@
 > **Parameters:** UINT16 wDialogID, UINT8 bResponse, INT16 wListItem, UINT8 bTextLength, char[] Text
 
 ## ClientCheckResponse - 103
-> **Parameters:** UINT8 type, UINT32 arg, UINT8 response
+> **Parameters:** UINT8 type, UINT32 address, UINT8 response
 
 ## GiveTakeDamage - 115
 > **Parameters:** bool bGiveOrTake, UINT16 wPlayerID, float damage_amount, UINT32 dWeaponID, UINT32 dBodypart
@@ -507,12 +515,12 @@
 > **Parameters:** No parameters.
 
 ## ClientJoin - 25
-> **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char[] auth_key, UINT8 iClientVerLen, char[] ClientVersion, UINT32 uiClientChallengeResponse
+> **Parameters:** UINT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char[] auth_key, UINT8 iClientVerLen, char[] ClientVersion, UINT32 uiClientChallengeResponse
 
 >**Additional Information:** uiClientChallengeResponse parameter is duplicated by the official client at the end, while other client implementations don't do this (they don't send it at all so it's 0).
 
 ## NPCJoin - 54
-> **Parameters:** INT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse
+> **Parameters:** UINT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse
 
 >**Additional Information:** this RPC will only get sent by NPCs.
 
@@ -522,4 +530,4 @@
 >**Additional Information:** This will be sent when an entity is in view of the camera. Multiple things can be shown at the same time. If something is not in view, the target will be 65535.
 
 ## ScmEvent - 96
-> **Parameters:** UINT16 wVehicleID, UINT32 param2, UINT32 param3, UINT32 eventType
+> **Parameters:** UINT32 wVehicleID, UINT32 param2, UINT32 param3, UINT32 eventType

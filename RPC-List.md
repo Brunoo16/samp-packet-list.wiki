@@ -162,13 +162,13 @@
 
 >**Additional Information:** bVehicleModels is an array of used vehicle models with size 212 (0 to 211).
 
+* ### UpdateScoresAndPings - ID: 155
+> **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping
+
 * ### GameModeRestart - ID: 40
 > **Parameters:** There are no parameters, just send this RPC to the player you wish to reconnect.
 
 >**Additional Information:** This RPC reconnects a player to the server showing him "The server is restarting..." message.
-
-* ### UpdateScoresAndPings - ID: 155
-> **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping
 
 * ### ApplyPlayerAnimation - ID: 86
 > **Parameters:** UINT16 wPlayerID, UINT8 AnimLibLength, char[] AnimLib, UINT8 AnimNameLength, char[] AnimName, float fDelta, bool loop, bool lockx, bool locky, bool freeze, UINT32 dTime
@@ -439,18 +439,18 @@
 
 # Incoming RPCs
 
-## VehicleDestroyed - 136
-> **Parameters:** UINT16 wVehicleID
-
-## UpdateVehicleDamageStatus - 106
-> **Parameters:** UINT16 wVehicleID, UINT32 panels, UINT32 doors, UINT8 lights, UINT8 tires
-
 ## EnterVehicle - 26
 > **Parameters:** UINT16 wVehicleID, UINT8 bIsPassenger
 
 >**Additional Information:** if bIsPassenger is 0, the player is about to enter the driver seat. If bIsPassenger is 1, the player is about to enter any of the passenger seats in the vehicle.
 
 ## ExitVehicle - 154
+> **Parameters:** UINT16 wVehicleID
+
+## UpdateVehicleDamageStatus - 106
+> **Parameters:** UINT16 wVehicleID, UINT32 panels, UINT32 doors, UINT8 lights, UINT8 tires
+
+## VehicleDestroyed - 136
 > **Parameters:** UINT16 wVehicleID
 
 ## SendSpawn - 52
@@ -530,4 +530,4 @@
 >**Additional Information:** This will be sent when an entity is in view of the camera. Multiple things can be shown at the same time. If something is not in view, the target will be 65535.
 
 ## ScmEvent - 96
-> **Parameters:** UINT32 wVehicleID, UINT32 param2, UINT32 param3, UINT32 eventType
+> **Parameters:** UINT32 wVehicleID, UINT32 param1, UINT32 param2, UINT32 eventType

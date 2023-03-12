@@ -1,14 +1,5 @@
 # Incoming Packets
 
-* ### ID_CONNECTION_REQUEST - ID: 11
-> **Parameters:** UINT8 Packet_ID
-
-* ### ID_AUTH_KEY - ID: 12
-> **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key
-
-* ### ID_MODIFIED_PACKET - ID: 38
-> **Parameters:** UINT8 Packet_ID
-
 * ### ID_DRIVER_SYNC - ID: 200
 > **Parameters:** UINT8 Packet_ID, UINT16 vehicle_id, UINT16 lrkey, UINT16 udkey, UINT16 keys, float quat_w, float quat_x, float quat_y, float quat_z, float X, float Y, float Z, float velocity_x, float velocity_y, float velocity_z, float vehicle_health, UINT8 player_health, UINT8 player_armour, 2_BITS additional_key, 6_BITS weapon_id, UINT8 siren_state, UINT8 landing_gear_state, UIN16 trailer_id, float train_speed
 
@@ -46,26 +37,3 @@
 
 * ### ID_SPECTATING_SYNC - ID: 212
 > **Parameters:** UINT8 Packet_ID, UINT16 lrkey, UINT16 udkey, UINT16 keys, float X, float Y, float Z
-
-# Outgoing Packets
-
-* ### ID_NO_FREE_INCOMING_CONNECTIONS - ID: 31
-> **Parameters:** UINT8 Packet_ID
-
-* ### ID_DISCONNECTION_NOTIFICATION - ID: 32
-> **Parameters:** UINT8 Packet_ID
-
-* ### ID_CONNECTION_LOST - ID: 33
-> **Parameters:** UINT8 Packet_ID
-
-* ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 34
-> **Parameters:** UINT8 Packet_ID
-
-* ### ID_CONNECTION_ATTEMPT_FAILED - ID: 35
-> **Parameters:** UINT8 Packet_ID
-
-* ### ID_CONNECTION_BANNED - ID: 36
-> **Parameters:** UINT8 Packet_ID
-
-* ### ID_INVALID_PASSWORD - ID: 37
-> **Parameters:** UINT8 Packet_ID

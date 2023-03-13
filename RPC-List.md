@@ -537,7 +537,7 @@
 ## OnPlayerPickupPickup - ID: 131
 > **Parameters:** INT32 iPickupID
 
-* ### OnPlayerSelectObject - ID: 27
+## OnPlayerSelectObject - ID: 27
 > **Parameters:** UINT32 selectType, UINT16 objectid, UINT32 model, float positionX, float positionY, float positionZ
 
 ## OnPlayerEditAttachedObject- ID: 116

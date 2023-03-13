@@ -244,7 +244,7 @@
 * ### SetPlayerTeam - ID: 69
 > **Parameters:** UINT16 wPlayerID, UINT8 bTeamID
 
-* ### PlayerPlaySound - ID: 16
+* ### PlaySound - ID: 16
 > **Parameters:** UINT32 soundid, float x, float y, float z
 
 * ### GivePlayerMoney - ID: 18

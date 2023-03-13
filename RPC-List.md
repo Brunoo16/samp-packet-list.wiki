@@ -169,7 +169,7 @@
 > **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping
 
 * ### GameModeRestart - ID: 40
-> **Parameters:** There are no parameters, just send this RPC to the player you wish to reconnect.
+> **Parameters:** There are no parameters, just send this RPC to the player that should be reconnected.
 
 >**Additional Information:** This RPC reconnects a player to the server showing him "The server is restarting..." message.
 

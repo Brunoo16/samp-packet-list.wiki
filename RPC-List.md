@@ -217,7 +217,7 @@
 * ### SetPlayerSpecialAction - ID: 88
 > **Parameters:** UINT8 bActionID
 
-* ### SetPlayerWeather - ID: 152
+* ### SetWeather - ID: 152
 > **Parameters:** UINT8 bWeatherID
 
 * ### SetWorldBounds - ID: 17

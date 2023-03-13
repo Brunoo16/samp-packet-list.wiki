@@ -369,7 +369,7 @@
 
 ## TextDraws
 
-* ### SelectTextDraw - ID: 83
+* ### ToggleSelectTextDraw - ID: 83
 > **Parameters:** UINT8 enable, UINT32 color
 
 >**Additional Information:** This RPC can be used to enable/disable TextDraw selection for clickable TextDraws. Use 1 to enable and 0 to disable.

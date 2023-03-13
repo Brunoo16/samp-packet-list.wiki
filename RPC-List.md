@@ -435,6 +435,9 @@
 * ### SetVehicleParams - ID: 161
 > **Parameters:** UINT16 wVehicleID, UINT8 bObjective, UINT8 bDoorsLocked
 
+* ### SetVehicleParamsEx - ID: 24
+> **Parameters:** UINT16 wVehicleID, UINT8 bEngine, UINT8 bLights, UINT8 bAlarm, UINT8 bDoors, UINT8 bBonnet, UINT8 bBoot, UINT8 bObjective, UINT8 bSiren, UINT8 bDoorDriver, UINT8 bDoorPassenger, UINT8 bDoorBackLeft, UINT8 bDoorBackRight, UINT8 bWindowDriver, UINT8 bWindowPassenger, UINT8 bWindowBackLeft, UINT8 bWindowBackRight
+
 * ### WorldVehicleAdd - ID: 164
 > **Parameters:** UINT16 wVehicleID, UINT32 ModelID, float X, float Y, float Z, float Angle, UINT8 InteriorColor1, UINT8 InteriorColor2, float Health, UINT8 interior, UINT32 DoorDamageStatus, UINT32 PanelDamageStatus, UINT8 LightDamageStatus, UINT8 tireDamageStatus, UINT8 addSiren, UINT8 modslot0, UINT8 modslot1, UINT8 modslot2, UINT8 modslot3, UINT8 modslot4, UINT8 modslot5, UINT8 modslot6, UINT8 modslot7, UINT8 modslot8, UINT8 modslot9, UINT8 modslot10, UINT8 modslot11, UINT8 modslot12, UINT8 modslot13, UINT8 PaintJob, UINT32 BodyColor1, UINT32 BodyColor2
 

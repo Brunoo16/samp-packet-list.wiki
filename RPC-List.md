@@ -57,16 +57,16 @@
 ## Gang Zones
 
 * ### AddGangZone - ID: 108
-> **Parameters:** UINT16 wGangZoneID, float min_x, float min_y, float max_x, float max_y, UINT32 color
+> **Parameters:** INT16 wGangZoneID, float min_x, float min_y, float max_x, float max_y, UINT32 color
 
 * ### GangZoneDestroy - ID: 120
-> **Parameters:** UINT16 wGangZoneID
+> **Parameters:** INT16 wGangZoneID
 
 * ### GangZoneFlash - ID: 121
-> **Parameters:** UINT16 wGangZoneID, UINT32 color
+> **Parameters:** INT16 wGangZoneID, UINT32 color
 
 * ### GangZoneStopFlash - ID: 85
-> **Parameters:** UINT16 wGangZoneID
+> **Parameters:** INT16 wGangZoneID
 
 ## Game Text
 

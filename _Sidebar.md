@@ -49,7 +49,7 @@
      * [Menu Select](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#menuselect---id-132)
      * [Menu Quit](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#menuquit---id-140)
      * [Select TextDraw](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#selecttextdraw---id-83)
-     * [Picked Up PickUp](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#pickupeduppickup---id-131)
+     * [Picked Up PickUp](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#pickeduppickup---id-131)
      * [Select Object](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#selectobject---id-27)
      * [Edit Attached Object](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#editattachedobject--id-116)
      * [Edit Object](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#editobject---id-117)

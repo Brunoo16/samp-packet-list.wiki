@@ -42,6 +42,7 @@
      * [Dialog Response](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#senddialogresponse---62)
      * [Client Check Response](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#clientcheckresponse---103)
      * [Give/Take Damage](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#givetakedamage---115)
+     * [Give Damage Actor](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#givedamageactor---id-177)
      * [Click Map](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#clickmap---119)
      * [Request Class](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#requestclass---128)
      * [Request Spawn](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#requestspawn---129)

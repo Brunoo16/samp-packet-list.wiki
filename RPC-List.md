@@ -481,7 +481,7 @@
 ## ExitVehicle - ID: 154
 > **Parameters:** UINT16 wVehicleID
 
-## UpdateVehicleDamageStatus - ID: 106
+## VehicleDamaged - ID: 106
 > **Parameters:** UINT16 wVehicleID, UINT32 panels, UINT32 doors, UINT8 lights, UINT8 tires
 
 ## ScmEvent - ID: 96
@@ -493,13 +493,13 @@
 ## SendSpawn - ID: 52
 > **Parameters:** No parameters.
 
-## SendChatMessage - ID: 101
+## ChatMessage - ID: 101
 > **Parameters:** UINT8 length, char[] ChatMessage
 
 ## InteriorChangeNotification - ID: 118
 > **Parameters:** UINT8 bInteriorID
 
-## SendDeathNotification - ID: 53
+## DeathNotification - ID: 53
 > **Parameters:** UINT8 bReason, UINT16 wKillerID
 
 ## SendCommand - ID: 50
@@ -508,7 +508,7 @@
 ## ClickPlayer - ID: 23
 > **Parameters:** UINT16 clickedplayer, UINT8 source
 
-## SendDialogResponse - ID: 62
+## DialogResponse - ID: 62
 > **Parameters:** INT16 wDialogID, UINT8 bResponse, INT16 wListItem, UINT8 bTextLength, char[] Text
 
 ## ClientCheckResponse - ID: 103
@@ -519,10 +519,10 @@
 
 >**Additional Information:** if bGiveOrTake is true, wPlayerID will receive the damage. If bGiveOrTake is false, wPlayerID will send the damage.
 
-## GiveDamageActor - ID: 177
+## GiveActorDamage - ID: 177
 > **Parameters:** bool unused, UINT16 wActorID, float damage_amount, UINT32 dWeaponID, UINT32 dBodypart
 
-## ClickMap - ID: 119
+## MapMarker - ID: 119
 > **Parameters:** float X, float Y, float Z
 
 ## RequestClass - ID: 128
@@ -531,25 +531,25 @@
 ## RequestSpawn - ID: 129
 > **Parameters:** No parameters.
 
-## OnPlayerSelectedMenuRow - ID: 132
+## MenuSelect - ID: 132
 > **Parameters:** UINT8 row
 
-## OnPlayerExitedMenu - ID: 140
+## MenuQuit - ID: 140
 > **Parameters:** No parameters.
 
-## OnPlayerSelectTextDraw - ID: 83
+## ClickTextDraw - ID: 83
 > **Parameters:** UINT16 clickedid
 
-## OnPlayerPickupPickup - ID: 131
+## PickedUpPickup - ID: 131
 > **Parameters:** INT32 iPickupID
 
-## OnPlayerSelectObject - ID: 27
+## SelectObject - ID: 27
 > **Parameters:** UINT32 selectType, UINT16 objectid, UINT32 model, float positionX, float positionY, float positionZ
 
-## OnPlayerEditAttachedObject- ID: 116
+## EditAttachedObject - ID: 116
 > **Parameters:** UINT32 response, UINT32 index, UINT32 model, UINT32 bone, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ, float scaleX, float scaleY, float scaleZ, UINT32 color1, UINT32 color2
 
-## OnPlayerEditObject - ID: 117
+## EditObject - ID: 117
 > **Parameters:** bool PlayerObject, UINT16 objectid, UINT32 response, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ
 
 >**Additional Information:** if PlayerObject is true, it means the object edited is a player object, otherwise it would be false.
@@ -567,7 +567,7 @@
 
 >**Additional Information:** this RPC will only get sent by NPCs.
 
-## OnCameraTarget - ID: 168
+## CameraTarget - ID: 168
 > **Parameters:** UINT16 ObjectTarget, UINT16 VehicleTarget, UINT16 PlayerTarget, UINT16 ActorTarget
 
 >**Additional Information:** This will be sent when an entity is in view of the camera. Multiple things can be shown at the same time. If something is not in view, the target will be 65535.

@@ -140,7 +140,10 @@
 ## Pickups
 
 * ### CreatePickup - ID: 95
-> **Parameters:** UINT32 dPickupID, UINT32 dModelID, UINT32 dSpawnType, float x, float y, float z
+> **Parameters:** INT32 iPickupID, INT32 iModelID, INT32 iSpawnType, float x, float y, float z
+
+* ### DestroyPickup - ID: 63
+> **Parameters:** INT32 iPickupID
 
 ## Player
 
@@ -158,7 +161,7 @@
 >**Additional Information:** reasons: 0 = Timeout, 1 = Quit, 2 = Kick/Ban.
 
 * ### InitGame - ID: 139
-> **Parameters:** bool bZoneNames, bool bUseCJWalk, bool bAllowWeapons, bool bLimitGlobalChatRadius, float fGlobalChatRadius, bool bStuntBonus, float fNameTagDistance, bool bDisableEnterExits, bool bNameTagLOS, bool bManualVehEngineAndLights, UINT32 wSpawnsAvailable, UINT16 wPlayerID, bool bShowNameTags, UINT32 dShowPlayerMarkers, UINT8 bWorldTime, UINT8 bWeather, float fGravity, bool bLanMode, UINT32 dDeathDropMoney, bool bInstagib, UINT32 dOnfootRate, UINT32 dInCarRate, UINT32 dWeaponRate, UINT32 dMultiplier, UINT32 dLagCompMode, UINT8 length, char[] HostName, UINT8 bVehicleModels, UINT32 dVehicleFriendlyFire
+> **Parameters:** bool bZoneNames, bool bUseCJWalk, bool bAllowWeapons, bool bLimitGlobalChatRadius, float fGlobalChatRadius, bool bStuntBonus, float fNameTagDistance, bool bDisableEnterExits, bool bNameTagLOS, bool bManualVehEngineAndLights, UINT32 dSpawnsAvailable, UINT16 wPlayerID, bool bShowNameTags, UINT32 dShowPlayerMarkers, UINT8 bWorldTime, UINT8 bWeather, float fGravity, bool bLanMode, UINT32 dDeathDropMoney, bool bInstagib, UINT32 dOnfootRate, UINT32 dInCarRate, UINT32 dWeaponRate, UINT32 dMultiplier, UINT32 dLagCompMode, UINT8 length, char[] HostName, UINT8 bVehicleModels, UINT32 dVehicleFriendlyFire
 
 >**Additional Information:** bVehicleModels is an array of used vehicle models with size 212 (0 to 211).
 
@@ -356,7 +359,7 @@
 ## TextDraws
 
 * ### SelectTextDraw - ID: 83
-> **Parameters:** UINT32 color, UINT8 enable
+> **Parameters:** UINT8 enable, UINT32 color
 
 >**Additional Information:** This RPC can be used to enable/disable TextDraw selection for clickable TextDraws. Use 1 to enable and 0 to disable.
 
@@ -364,7 +367,7 @@
 > **Parameters:** UINT16 wTextDrawID, UINT16 TextLength, char[] Text
 
 * ### ShowTextDraw - ID: 134
-> **Parameters:** UINT16 wTextDrawID, UINT8 Flags, float fLetterWidth, float fLetterHeight, UINT32 dwLetterColor, float fLineWidth, float fLineHeight, UINT32 dwBoxColor, UINT8 Shadow, UINT8 Outline, UINT32 dwBackgroundColor, UINT8 Style, UINT8 Selectable, float fX, float fY, UINT16 wModelID, float fRotX, float fRotY, float fRotZ, float fZoom, UINT16 wColor1, UINT16 wColor2, UINT16 szTextLen, char[] szText
+> **Parameters:** UINT16 wTextDrawID, UINT8 Flags, float fLetterWidth, float fLetterHeight, UINT32 dLetterColor, float fLineWidth, float fLineHeight, UINT32 dBoxColor, UINT8 Shadow, UINT8 Outline, UINT32 dBackgroundColor, UINT8 Style, UINT8 Selectable, float fX, float fY, UINT16 wModelID, float fRotX, float fRotY, float fRotZ, float fZoom, INT16 wColor1, INT16 wColor2, UINT16 szTextLen, char[] szText
 
 >**Additional Information:** global textdraws use IDs 0-2047 and per-player use IDs 2048-2303.
 
@@ -426,6 +429,9 @@
 > **Parameters:** UINT16 wVehicleID
 
 ## 3D Text Labels
+
+* ### Create3DTextLabel - ID: 36
+> **Parameters:** UINT16 wLabelID, UINT32 color, float x, float y, float z, float DrawDistance, UINT8 LOS, UINT16 attachedPlayer, UINT16 attachedVehicle, CSTRING text[64]
 
 * ### Update3DTextLabel - ID: 58
 > **Parameters:** UINT16 wLabelID
@@ -510,7 +516,7 @@
 > **Parameters:** UINT16 clickedid
 
 ## OnPlayerPickupPickup - ID: 131
-> **Parameters:** UINT32 dPickupID
+> **Parameters:** INT32 iPickupID
 
 ## OnPlayerEditAttachedObject- ID: 116
 > **Parameters:** UINT32 response, UINT32 index, UINT32 model, UINT32 bone, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ, float scaleX, float scaleY, float scaleZ, INT32 color1, INT32 color2

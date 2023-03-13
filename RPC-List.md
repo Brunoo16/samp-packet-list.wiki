@@ -335,10 +335,10 @@
 * ### SetPlayerWantedLevel - ID: 133
 > **Parameters:** UINT8 bWantedLevel
 
-* ### SetPlayerCameraPos - ID: 157
+* ### SetCameraPos - ID: 157
 > **Parameters:** float lookposX, float lookposY, float lookposZ
 
-* ### SetPlayerCameraLookAt - ID: 158
+* ### SetCameraLookAt - ID: 158
 > **Parameters:** float lookposX, float lookposY, float lookposZ, UINT8 cutType
 
 ## Spawn Info

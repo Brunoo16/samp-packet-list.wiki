@@ -162,7 +162,7 @@
 * ### ServerJoin - ID: 137
 > **Parameters:** UINT16 wPlayerID, UINT32 dColor, UINT8 isNPC, UINT8 PlayerNameLength, char[] PlayerName
 
->**Additional Information:** Keep dColor parameter as 0.
+>**Additional Information:** Keeping dColor parameter as 0 will make random color on each client.
 
 * ### ServerQuit - ID: 138
 > **Parameters:** UINT16 wPlayerID, UINT8 reason

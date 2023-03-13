@@ -51,7 +51,7 @@
      * [Select TextDraw](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#selecttextdraw---id-83)
      * [Picked Up PickUp](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#pickeduppickup---id-131)
      * [Select Object](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#selectobject---id-27)
-     * [Edit Attached Object](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#editedattachedobject--id-116)
+     * [Edit Attached Object](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#editedattachedobject---id-116)
      * [Edit Object](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#editedobject---id-117)
      * [Update Scores and Pings](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#updatescoresandpings---id-155)
      * [Client Join](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#clientjoin---id-25)

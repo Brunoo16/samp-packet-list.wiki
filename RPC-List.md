@@ -554,7 +554,7 @@
 
 >**Additional Information:** if PlayerObject is true, it means the object edited is a player object, otherwise it would be false.
 
-## UpdateScoresAndPings - 155
+## UpdateScoresAndPings - ID: 155
 > **Parameters:** No parameters.
 
 ## ClientJoin - ID: 25

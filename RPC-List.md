@@ -525,10 +525,10 @@
 ## MapMarker - ID: 119
 > **Parameters:** float X, float Y, float Z
 
-## RequestClass - ID: 128
+## ClassRequest - ID: 128
 > **Parameters:** UINT16 wClassID
 
-## RequestSpawn - ID: 129
+## SpawnRequest - ID: 129
 > **Parameters:** No parameters.
 
 ## MenuSelect - ID: 132

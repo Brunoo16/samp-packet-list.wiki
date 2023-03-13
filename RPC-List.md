@@ -119,14 +119,14 @@
 * ### AttachCameraToObject - ID: 81
 > **Parameters:** UINT16 wObjectID
 
-* ### SelectObject - ID: 27
-> **Parameters:** There are no parameters, just send this RPC to the player that should be able to select the object.
-
 * ### EditAttachedObject- ID: 116
 > **Parameters:** UINT32 index
 
 * ### EditObject - ID: 117
 > **Parameters:** bool PlayerObject, UINT16 wObjectID
+
+* ### SelectObject - ID: 27
+> **Parameters:** There are no parameters, just send this RPC to the player that should be able to select the object.
 
 * ### CancelEdit - ID: 28
 > **Parameters:** There are no parameters, just send this RPC to the player that should quit the object editing.

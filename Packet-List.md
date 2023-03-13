@@ -7,7 +7,7 @@
 It can contain following values in it's 32 bits:
 >- FLOAT train speed for trains
 >- FLOAT bike incline for bikes
->- Uint16 + Uint16 Hydra thrust angle
+>- UINT16 + UINT16 Hydra thrust angle
 
 * ### ID_RCON_COMMAND - ID: 201
 > **Parameters:** UINT8 Packet_ID, UINT32 text_length, char[] cmd_text

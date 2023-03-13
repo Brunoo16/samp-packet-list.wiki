@@ -26,7 +26,7 @@
 ## Attached Objects
 
 * ### SetPlayerAttachedObject - ID: 113
-> **Parameters:** UINT16 playerid, UINT32 Index, bool create, UINT32 Model, UINT32 bone, float fOffsetX, float fOffsetY, float fOffsetZ, float fRotX, float fRotY, float fRotZ, float fScaleX, float fScaleY, float fScaleZ, INT32 materialcolor1, INT32 materialcolor2
+> **Parameters:** UINT16 playerid, UINT32 Index, bool create, UINT32 Model, UINT32 bone, float fOffsetX, float fOffsetY, float fOffsetZ, float fRotX, float fRotY, float fRotZ, float fScaleX, float fScaleY, float fScaleZ, UINT32 materialcolor1, UINT32 materialcolor2
 
 >**Additional Information:** This RPC can be used to Attach/Remove objects from players. To attach, the 3rd parameter (bool create) must be true. To remove, send the first three parameters only and make sure the 3rd one is false.
 
@@ -133,6 +133,9 @@
 
 * ### DestroyObject - ID: 47
 > **Parameters:** UINT16 wObjectID
+
+* ### MoveObject - ID: 99
+> **Parameters:** UINT16 wObjectID, float x, float y, float z, float target_X, float target_Y, float target_Z, float speed, float target_rX, float target_rY, float target_rZ
 
 * ### StopObject - ID: 122
 > **Parameters:** UINT16 wObjectID
@@ -533,6 +536,9 @@
 
 ## OnPlayerPickupPickup - ID: 131
 > **Parameters:** INT32 iPickupID
+
+* ### OnPlayerSelectObject - ID: 27
+> **Parameters:** UINT32 selectType, UINT16 objectid, UINT32 model, float positionX, float positionY, float positionZ
 
 ## OnPlayerEditAttachedObject- ID: 116
 > **Parameters:** UINT32 response, UINT32 index, UINT32 model, UINT32 bone, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ, float scaleX, float scaleY, float scaleZ, INT32 color1, INT32 color2

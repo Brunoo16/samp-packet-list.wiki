@@ -177,6 +177,9 @@
 * ### UpdateScoresAndPings - ID: 155
 > **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping
 
+* ### ClientCheck - ID: 103
+> **Parameters:** UINT8 type, UINT32 address, UINT16 offset, UINT16 count
+
 * ### GameModeRestart - ID: 40
 > **Parameters:** There are no parameters, just send this RPC to the player that should be reconnected.
 

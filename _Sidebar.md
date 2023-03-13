@@ -50,6 +50,7 @@
      * [Exit Menu](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#onplayerexitedmenu---id-140)
      * [Select TextDraw](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#onplayerselecttextdraw---id-83)
      * [Pick Up PickUp](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#onplayerpickuppickup---id-131)
+     * [Select Object](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#onplayerselectobject---id-27)
      * [Edit Attached Object](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#onplayereditattachedobject--id-116)
      * [Edit Object](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#onplayereditobject---id-117)
      * [Update Scores and Pings](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#updatescoresandpings---id-155)

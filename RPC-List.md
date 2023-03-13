@@ -52,7 +52,7 @@
 ## Dialogs
 
 * ### ShowDialog - ID: 61
-> **Parameters:** UINT16 wDialogID, UINT8 bDialogStyle, UINT8 bTitleLength, char[] szTitle, UINT8 bButton1Len, char[] szButton1, UINT8 bButton2Len, char[] szButton2, CSTRING szInfo
+> **Parameters:** INT16 wDialogID, UINT8 bDialogStyle, UINT8 bTitleLength, char[] szTitle, UINT8 bButton1Len, char[] szButton1, UINT8 bButton2Len, char[] szButton2, CSTRING szInfo
 
 ## Gang Zones
 
@@ -233,7 +233,7 @@
 > **Parameters:** UINT32 soundid, float x, float y, float z
 
 * ### GivePlayerMoney - ID: 18
-> **Parameters:** INT32 dMoney
+> **Parameters:** INT32 iMoney
 
 * ### ResetPlayerMoney - ID: 20
 > **Parameters:** There are no parameters, just send this RPC to the player you wish to reset the money.
@@ -300,7 +300,7 @@
 > **Parameters:** UINT32 length, char[] Name
 
 * ### SetPlayerDrunkLevel - ID: 35
-> **Parameters:** INT32 dDrunkLevel
+> **Parameters:** INT32 iDrunkLevel
 
 * ### SetPlayerFightingStyle - ID: 89
 > **Parameters:** UINT16 wPlayerID, UINT8 fightstyle
@@ -337,7 +337,7 @@
 >**Additional Information:** if bRequestOutcome is false, it means the ClassID recieved was invalid (not selectable), and the rest of the Bitstream is empty. The data after bRequestOutcome is identical to the one of SetSpawnInfo.
 
 * ### RequestSpawn - ID: 129
-> **Parameters:** No parameters.
+> **Parameters:** UINT32 allow
 
 
 ## Spectate
@@ -478,7 +478,7 @@
 > **Parameters:** UINT16 clickedplayer, UINT8 source
 
 ## SendDialogResponse - ID: 62
-> **Parameters:** UINT16 wDialogID, UINT8 bResponse, INT16 wListItem, UINT8 bTextLength, char[] Text
+> **Parameters:** INT16 wDialogID, UINT8 bResponse, INT16 wListItem, UINT8 bTextLength, char[] Text
 
 ## ClientCheckResponse - ID: 103
 > **Parameters:** UINT8 type, UINT32 address, UINT8 response

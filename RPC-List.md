@@ -119,7 +119,7 @@
 * ### AttachCameraToObject - ID: 81
 > **Parameters:** UINT16 wObjectID
 
-* ### EditAttachedObject- ID: 116
+* ### EditAttachedObject - ID: 116
 > **Parameters:** UINT32 index
 
 * ### EditObject - ID: 117

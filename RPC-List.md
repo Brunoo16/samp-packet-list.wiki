@@ -537,7 +537,7 @@
 ## MenuQuit - ID: 140
 > **Parameters:** No parameters.
 
-## ClickTextDraw - ID: 83
+## SelectTextDraw - ID: 83
 > **Parameters:** UINT16 clickedid
 
 ## PickedUpPickup - ID: 131

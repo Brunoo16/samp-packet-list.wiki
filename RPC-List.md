@@ -125,7 +125,7 @@
 * ### EditObject - ID: 117
 > **Parameters:** bool PlayerObject, UINT16 wObjectID
 
-* ### EnterSelectObject - ID: 27
+* ### EnterEditObject - ID: 27
 > **Parameters:** There are no parameters, just send this RPC to the player that should be able to select the object.
 
 * ### CancelEdit - ID: 28

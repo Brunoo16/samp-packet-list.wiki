@@ -32,7 +32,7 @@
      * [Enter Vehicle](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#entervehicle---id-26)
      * [Exit Vehicle](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#exitvehicle---id-154)
      * [Vehicle Damaged](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#vehicledamaged---id-106)
-     * [Scm Event](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#scmevent---id-96)
+     * [Scm Event](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#scmevent---id-96-1)
      * [Vehicle Destroyed](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#vehicledestroyed---id-136)
      * [Send Spawn](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#sendspawn---id-52)
      * [Chat Message](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#chatmessage---id-101)

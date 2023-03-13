@@ -421,7 +421,7 @@
 * ### UpdateVehicleDamageStatus - ID: 106
 > **Parameters:** UINT16 wVehicleID, UINT32 panels, UINT32 doors, UINT8 lights, UINT8 tires
 
-## ScmEvent - ID: 96
+* ### ScmEvent - ID: 96
 > **Parameters:** UINT16 wPlayerID, UINT32 eventType, UINT32 wVehicleID, UINT32 param1, UINT32 param2
 
 * ### SetVehicleNumberPlate - ID: 123

@@ -120,7 +120,7 @@
 > **Parameters:** UINT16 wObjectID
 
 * ### SelectObject - ID: 27
-> **Parameters:** UINT16 wObjectID
+> **Parameters:** There are no parameters.
 
 * ### CancelEdit - ID: 28
 > **Parameters:** UINT16 wPlayerID

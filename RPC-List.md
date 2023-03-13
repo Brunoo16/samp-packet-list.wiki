@@ -320,7 +320,7 @@
 * ### SetPlayerFightingStyle - ID: 89
 > **Parameters:** UINT16 wPlayerID, UINT8 fightstyle
 
-* ### SetPlayerInterior - ID: 156
+* ### SetInterior - ID: 156
 > **Parameters:** UINT8 bInteriorID
 
 * ### SetPlayerColor - ID: 72

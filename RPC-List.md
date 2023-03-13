@@ -120,7 +120,7 @@
 > **Parameters:** UINT16 wObjectID
 
 * ### SelectObject - ID: 27
-> **Parameters:** There are no parameters.
+> **Parameters:** There are no parameters, just send this RPC to the player that should be able to select the object.
 
 * ### CancelEdit - ID: 28
 > **Parameters:** UINT16 wPlayerID

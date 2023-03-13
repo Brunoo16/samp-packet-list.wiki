@@ -27,7 +27,7 @@
      * [Vehicles](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#vehicles)
      * [3D Labels](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#3d-text-labels)
      * [World Time](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#world-time)
-     * [Targeting](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#targeting)
+     * [Camera Target](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#cameratarget)
   * [Incoming RPCs](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#incoming-rpcs)
      * [Enter Vehicle](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#entervehicle---id-26)
      * [Exit Vehicle](https://github.com/Brunoo16/samp-packet-list/wiki/RPC-List#exitvehicle---id-154)

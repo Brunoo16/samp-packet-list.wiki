@@ -394,6 +394,12 @@
 * ### RemoveVehicleComponent - ID: 57
 > **Parameters:** UINT16 wVehicleID, UINT16 wComponentID
 
+* ### AttachTrailerToVehicle - ID: 148
+> **Parameters:** UINT16 wTrailerID, UINT16 wVehicleID
+
+* ### DetachTrailerFromVehicle - ID: 149
+> **Parameters:** UINT16 wVehicleID
+
 * ### LinkVehicleToInterior - ID: 65
 > **Parameters:** UINT16 wVehicleID, UINT8 bInteriorID
 
@@ -414,6 +420,11 @@
 
 * ### SetVehicleHealth - ID: 147
 > **Parameters:** UINT16 wVehicleID, float Health
+
+* ### SetVehicleVelocity - ID: 91
+> **Parameters:** UINT8 turn, float x, float y, float z
+
+>**Additional Information:** if turn is 1, angular velocity will be applied.
 
 * ### SetVehiclePos - ID: 159
 > **Parameters:** UINT16 wVehicleID, float x, float y, float z

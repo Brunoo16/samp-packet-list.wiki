@@ -343,12 +343,12 @@
 * ### SetSpawnInfo - ID: 68
 > **Parameters:** UINT8 byteTeam, UINT32 dSkin, UINT8 unused, float X, float Y, float Z, float fRotation, UINT32 dSpawnWeapons1, UINT32 dSpawnWeapons2, UINT32 dSpawnWeapons3, UINT32 dSpawnWeaponsAmmo1, UINT32 dSpawnWeaponsAmmo2, UINT32 dSpawnWeaponsAmmo3
 
-* ### RequestClassResponse - ID: 128
+* ### RequestClass - ID: 128
 > **Parameters:** UINT8 bRequestResponse, UINT8 byteTeam, UINT32 dSkin, UINT8 unused, float X, float Y, float Z, float fRotation, UINT32 dSpawnWeapons1, UINT32 dSpawnWeapons2, UINT32 dSpawnWeapons3, UINT32 dSpawnWeaponsAmmo1, UINT32 dSpawnWeaponsAmmo2, UINT32 dSpawnWeaponsAmmo3
 
 >**Additional Information:** if bRequestResponse is false, it means the ClassID recieved was invalid (not selectable), and the rest of the Bitstream is empty. The data after bRequestResponse is identical to the one of SetSpawnInfo.
 
-* ### RequestSpawnResponse - ID: 129
+* ### RequestSpawn - ID: 129
 > **Parameters:** UINT8 bRequestResponse
 
 >**Additional Information:** if bRequestResponse is false, it means the spawn request was declined.
@@ -525,10 +525,10 @@
 ## MapMarker - ID: 119
 > **Parameters:** float X, float Y, float Z
 
-## RequestClass - ID: 128
+## RequestClass - ID: 128 
 > **Parameters:** UINT16 wClassID
 
-## RequestSpawn - ID: 129
+## RequestSpawn - ID: 129 
 > **Parameters:** No parameters.
 
 ## MenuSelect - ID: 132

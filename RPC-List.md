@@ -282,7 +282,7 @@
 * ### SetWeaponAmmo - ID: 145
 > **Parameters:** UINT8 bWeaponID, UINT16 wAmmo
 
-* ### SetPlayerCameraBehindPlayer - ID: 162
+* ### SetCameraBehind - ID: 162
 > **Parameters:** There are no parameters, just send this RPC to the player you wish to set the camera behind.
 
 * ### SetArmedWeapon - ID: 67

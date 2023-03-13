@@ -473,7 +473,7 @@
 
 >**Additional Information:** Pretty much the same as SetPlayerTime, except it only sets the hour, and not minutes.
 
-## Targeting
+## Camera Target
 * ### ToggleCameraTarget - ID: 170
 > **Parameters:**  bool bEnabled
 

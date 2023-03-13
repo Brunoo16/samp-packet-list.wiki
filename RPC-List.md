@@ -122,14 +122,8 @@
 * ### SelectObject - ID: 27
 > **Parameters:** There are no parameters, just send this RPC to the player that should be able to select the object.
 
-* ### EditAttachedObject- ID: 116
-> **Parameters:** UINT32 index
-
-* ### EditObject - ID: 117
-> **Parameters:** bool PlayerObject, UINT16 wObjectID
-
 * ### CancelEdit - ID: 28
-> **Parameters:** There are no parameters, just send this RPC to the player that should quit the object editing.
+> **Parameters:** UINT16 wPlayerID
 
 * ### SetObjectPos - ID: 45
 > **Parameters:** UINT16 wObjectID, float x, float y, float z
@@ -547,7 +541,7 @@
 > **Parameters:** UINT32 selectType, UINT16 objectid, UINT32 model, float positionX, float positionY, float positionZ
 
 ## OnPlayerEditAttachedObject- ID: 116
-> **Parameters:** UINT32 response, UINT32 index, UINT32 model, UINT32 bone, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ, float scaleX, float scaleY, float scaleZ, UINT32 color1, UINT32 color2
+> **Parameters:** UINT32 response, UINT32 index, UINT32 model, UINT32 bone, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ, float scaleX, float scaleY, float scaleZ, INT32 color1, INT32 color2
 
 ## OnPlayerEditObject - ID: 117
 > **Parameters:** bool PlayerObject, UINT16 objectid, UINT32 response, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ

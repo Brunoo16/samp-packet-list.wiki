@@ -546,10 +546,10 @@
 ## SelectObject - ID: 27
 > **Parameters:** UINT32 selectType, UINT16 objectid, UINT32 model, float positionX, float positionY, float positionZ
 
-## EditAttachedObject - ID: 116
+## EditedAttachedObject - ID: 116
 > **Parameters:** UINT32 response, UINT32 index, UINT32 model, UINT32 bone, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ, float scaleX, float scaleY, float scaleZ, UINT32 color1, UINT32 color2
 
-## EditObject - ID: 117
+## EditedObject - ID: 117
 > **Parameters:** bool PlayerObject, UINT16 objectid, UINT32 response, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ
 
 >**Additional Information:** if PlayerObject is true, it means the object edited is a player object, otherwise it would be false.

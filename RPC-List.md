@@ -340,7 +340,7 @@
 >**Additional Information:** if bRequestResponse is false, it means the ClassID recieved was invalid (not selectable), and the rest of the Bitstream is empty. The data after bRequestResponse is identical to the one of SetSpawnInfo.
 
 * ### SpawnPlayer - ID: 129
-> **Parameters:** UINT32 bRequestResponse
+> **Parameters:** UINT8 bRequestResponse
 
 >**Additional Information:** if bRequestResponse is false, it means the spawn request was declined.
 

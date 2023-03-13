@@ -329,12 +329,12 @@
 ## Spawn Info
 
 * ### SetSpawnInfo - ID: 68
-> **Parameters:** UINT8 byteTeam, INT32 iSkin, UINT8 unused, float X, float Y, float Z, float fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
+> **Parameters:** UINT8 byteTeam, UINT32 dSkin, UINT8 unused, float X, float Y, float Z, float fRotation, UINT32 dSpawnWeapons1, UINT32 dSpawnWeapons2, UINT32 dSpawnWeapons3, UINT32 dSpawnWeaponsAmmo1, UINT32 dSpawnWeaponsAmmo2, UINT32 dSpawnWeaponsAmmo3
 
 * ### RequestClass - ID: 128
-> **Parameters:** UINT8 bRequestOutcome, UINT8 byteTeam, INT32 iSkin, UINT8 unused, float X, float Y, float Z, float fRotation, INT32 iSpawnWeapons1, INT32 iSpawnWeapons2, INT32 iSpawnWeapons3, INT32 iSpawnWeaponsAmmo1, INT32 iSpawnWeaponsAmmo2, INT32 iSpawnWeaponsAmmo3
+> **Parameters:** UINT8 bRequestOutcome, UINT8 byteTeam, UINT32 dSkin, UINT8 unused, float X, float Y, float Z, float fRotation, UINT32 dSpawnWeapons1, UINT32 dSpawnWeapons2, UINT32 dSpawnWeapons3, UINT32 dSpawnWeaponsAmmo1, UINT32 dSpawnWeaponsAmmo2, UINT32 dSpawnWeaponsAmmo3
 
->**Additional Information:** if bRequestOutcome is false, it means the ClassID recieved was invalid, and the rest of the Bitstream is empty. The data after bRequestOutcome is identical to the one of SetSpawnInfo.
+>**Additional Information:** if bRequestOutcome is false, it means the ClassID recieved was invalid (not selectable), and the rest of the Bitstream is empty. The data after bRequestOutcome is identical to the one of SetSpawnInfo.
 
 
 ## Spectate
@@ -485,6 +485,9 @@
 
 >**Additional Information:** if bGiveOrTake is true, wPlayerID will receive the damage. If bGiveOrTake is false, wPlayerID will send the damage.
 
+## GiveDamageActor - 177
+> **Parameters:** bool unused, UINT16 wActorID, float damage_amount, UINT32 dWeaponID, UINT32 dBodypart
+
 ## ClickMap - 119
 > **Parameters:** float X, float Y, float Z
 
@@ -518,12 +521,12 @@
 > **Parameters:** No parameters.
 
 ## ClientJoin - 25
-> **Parameters:** UINT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char[] auth_key, UINT8 iClientVerLen, char[] ClientVersion, UINT32 uiClientChallengeResponse
+> **Parameters:** UINT32 dVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char[] auth_key, UINT8 iClientVerLen, char[] ClientVersion, UINT32 uiClientChallengeResponse
 
 >**Additional Information:** uiClientChallengeResponse parameter is duplicated by the official client at the end, while other client implementations don't do this (they don't send it at all so it's 0).
 
 ## NPCJoin - 54
-> **Parameters:** UINT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse
+> **Parameters:** UINT32 dVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse
 
 >**Additional Information:** this RPC will only get sent by NPCs.
 

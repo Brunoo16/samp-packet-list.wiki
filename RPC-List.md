@@ -279,7 +279,7 @@
 * ### SetPlayerArmour - ID: 66
 > **Parameters:** float armour
 
-* ### SetPlayerAmmo - ID: 145
+* ### SetWeaponAmmo - ID: 145
 > **Parameters:** UINT8 bWeaponID, UINT16 wAmmo
 
 * ### SetPlayerCameraBehindPlayer - ID: 162

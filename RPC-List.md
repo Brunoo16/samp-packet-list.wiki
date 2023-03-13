@@ -311,7 +311,7 @@
 * ### SendClientMessage - ID: 93
 > **Parameters:** UINT32 dColor, UINT32 dMessageLength, char[] Message
 
-* ### SetPlayerShopName - ID: 33
+* ### SetShopName - ID: 33
 > **Parameters:** UINT32 length, char[] Name
 
 * ### SetPlayerDrunkLevel - ID: 35

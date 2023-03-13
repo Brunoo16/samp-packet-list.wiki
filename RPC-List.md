@@ -407,7 +407,7 @@
 > **Parameters:** UINT16 wVehicleID, UINT8 bSeatID
 
 * ### RemovePlayerFromVehicle - ID: 71
-> **Parameters:** There are no parameters, just send this RPC to the player you wish to remove from a vehicle.
+> **Parameters:** There are no parameters, just send this RPC to the player that should be removed from a vehicle.
 
 * ### UpdateVehicleDamageStatus - ID: 106
 > **Parameters:** UINT16 wVehicleID, UINT32 panels, UINT32 doors, UINT8 lights, UINT8 tires

@@ -423,7 +423,7 @@
 > **Parameters:** UINT16 wVehicleID, UINT8 bObjective, UINT8 bDoorsLocked
 
 * ### WorldVehicleAdd - ID: 164
-> **Parameters:** INT16 wVehicleID, INT32 ModelID, float X, float Y, float Z, float Angle, INT8 InteriorColor1, INT8 InteriorColor2, float Health, INT8 interior, INT32 DoorDamageStatus, INT32 PanelDamageStatus, INT8 LightDamageStatus, INT8 tireDamageStatus, INT8 addsiren, INT8 modslot0, INT8 modslot1, INT8 modslot2, INT8 modslot3, INT8 modslot4, INT8 modslot5, INT8 modslot6, INT8 modslot7, INT8 modslot8, INT8 modslot9, INT8 modslot10, INT8 modslot11, INT8 modslot12, INT8 modslot13, INT8 PaintJob, INT32 BodyColor1, INT32 BodyColor2
+> **Parameters:** UINT16 wVehicleID, UINT32 ModelID, float X, float Y, float Z, float Angle, UINT8 InteriorColor1, UINT8 InteriorColor2, float Health, UINT8 interior, UINT32 DoorDamageStatus, UINT32 PanelDamageStatus, UINT8 LightDamageStatus, UINT8 tireDamageStatus, UINT8 addSiren, UINT8 modslot0, UINT8 modslot1, UINT8 modslot2, UINT8 modslot3, UINT8 modslot4, UINT8 modslot5, UINT8 modslot6, UINT8 modslot7, UINT8 modslot8, UINT8 modslot9, UINT8 modslot10, UINT8 modslot11, UINT8 modslot12, UINT8 modslot13, UINT8 PaintJob, UINT32 BodyColor1, UINT32 BodyColor2
 
 * ### WorldVehicleRemove - ID: 165
 > **Parameters:** UINT16 wVehicleID
@@ -431,7 +431,7 @@
 ## 3D Text Labels
 
 * ### Create3DTextLabel - ID: 36
-> **Parameters:** UINT16 wLabelID, UINT32 color, float x, float y, float z, float DrawDistance, UINT8 LOS, UINT16 attachedPlayer, UINT16 attachedVehicle, CSTRING text[4096]
+> **Parameters:** UINT16 wLabelID, UINT32 color, float x, float y, float z, float DrawDistance, UINT8 testLOS, UINT16 attachedPlayer, UINT16 attachedVehicle, CSTRING text[4096]
 
 * ### Update3DTextLabel - ID: 58
 > **Parameters:** UINT16 wLabelID

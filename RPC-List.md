@@ -336,6 +336,9 @@
 
 >**Additional Information:** if bRequestOutcome is false, it means the ClassID recieved was invalid (not selectable), and the rest of the Bitstream is empty. The data after bRequestOutcome is identical to the one of SetSpawnInfo.
 
+* ### RequestSpawn - ID: 129
+> **Parameters:** No parameters.
+
 
 ## Spectate
 
@@ -434,85 +437,85 @@
 >**Additional Information:** Pretty much the same as SetPlayerTime, except it only sets the hour, and not minutes.
 
 ## Targeting
-* ### SetTargeting - 170
+* ### SetTargeting - ID: 170
 > **Parameters:**  bool bEnabled
 
 # Incoming RPCs
 
-## EnterVehicle - 26
+## EnterVehicle - ID: 26
 > **Parameters:** UINT16 wVehicleID, UINT8 bIsPassenger
 
 >**Additional Information:** if bIsPassenger is 0, the player is about to enter the driver seat. If bIsPassenger is 1, the player is about to enter any of the passenger seats in the vehicle.
 
-## ExitVehicle - 154
+## ExitVehicle - ID: 154
 > **Parameters:** UINT16 wVehicleID
 
-## UpdateVehicleDamageStatus - 106
+## UpdateVehicleDamageStatus - ID: 106
 > **Parameters:** UINT16 wVehicleID, UINT32 panels, UINT32 doors, UINT8 lights, UINT8 tires
 
-## ScmEvent - 96
+## ScmEvent - ID: 96
 > **Parameters:** UINT32 wVehicleID, UINT32 param1, UINT32 param2, UINT32 eventType
 
-## VehicleDestroyed - 136
+## VehicleDestroyed - ID: 136
 > **Parameters:** UINT16 wVehicleID
 
-## SendSpawn - 52
+## SendSpawn - ID: 52
 > **Parameters:** No parameters.
 
-## SendChatMessage - 101
+## SendChatMessage - ID: 101
 > **Parameters:** UINT8 length, char[] ChatMessage
 
-## InteriorChangeNotification - 118
+## InteriorChangeNotification - ID: 118
 > **Parameters:** UINT8 bInteriorID
 
-## SendDeathNotification - 53
+## SendDeathNotification - ID: 53
 > **Parameters:** UINT8 bReason, UINT16 wKillerID
 
-## SendCommand - 50
+## SendCommand - ID: 50
 > **Parameters:** UINT32 length, char[] commandtext
 
-## ClickPlayer - 23
+## ClickPlayer - ID: 23
 > **Parameters:** UINT16 clickedplayer, UINT8 source
 
-## SendDialogResponse - 62
+## SendDialogResponse - ID: 62
 > **Parameters:** UINT16 wDialogID, UINT8 bResponse, INT16 wListItem, UINT8 bTextLength, char[] Text
 
-## ClientCheckResponse - 103
+## ClientCheckResponse - ID: 103
 > **Parameters:** UINT8 type, UINT32 address, UINT8 response
 
-## GiveTakeDamage - 115
+## GiveTakeDamage - ID: 115
 > **Parameters:** bool bGiveOrTake, UINT16 wPlayerID, float damage_amount, UINT32 dWeaponID, UINT32 dBodypart
 
 >**Additional Information:** if bGiveOrTake is true, wPlayerID will receive the damage. If bGiveOrTake is false, wPlayerID will send the damage.
 
-## GiveDamageActor - 177
+## GiveDamageActor - ID: 177
 > **Parameters:** bool unused, UINT16 wActorID, float damage_amount, UINT32 dWeaponID, UINT32 dBodypart
 
-## ClickMap - 119
+## ClickMap - ID: 119
 > **Parameters:** float X, float Y, float Z
 
-## RequestClass - 128
+## RequestClass - ID: 128
 > **Parameters:** UINT16 wClassID
 
-## RequestSpawn - 129
+## RequestSpawn - ID: 129
 > **Parameters:** No parameters.
 
-## OnPlayerSelectedMenuRow - 132
+## OnPlayerSelectedMenuRow - ID: 132
 > **Parameters:** UINT8 row
 
-## OnPlayerExitedMenu - 140
+## OnPlayerExitedMenu - ID: 140
 > **Parameters:** No parameters.
 
 ## OnPlayerSelectTextDraw - ID: 83
 > **Parameters:** UINT16 clickedid
 
-## OnPlayerPickupPickup - 131
+## OnPlayerPickupPickup - ID: 131
 > **Parameters:** UINT32 dPickupID
 
-## OnPlayerEditAttachedObject- 116
+## OnPlayerEditAttachedObject- ID: 116
 > **Parameters:** UINT32 response, UINT32 index, UINT32 model, UINT32 bone, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ, float scaleX, float scaleY, float scaleZ, INT32 color1, INT32 color2
 
-## OnPlayerEditObject - 117
+## OnPlayerEditObject - ID: 117
 > **Parameters:** bool PlayerObject, UINT16 objectid, UINT32 response, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ
 
 >**Additional Information:** if PlayerObject is true, it means the object edited is a player object, otherwise it would be false.
@@ -520,17 +523,17 @@
 ## UpdateScoresAndPings - 155
 > **Parameters:** No parameters.
 
-## ClientJoin - 25
-> **Parameters:** UINT32 dVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char[] auth_key, UINT8 iClientVerLen, char[] ClientVersion, UINT32 uiClientChallengeResponse
+## ClientJoin - ID: 25
+> **Parameters:** UINT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse, UINT8 byteAuthKeyLen, char[] auth_key, UINT8 iClientVerLen, char[] ClientVersion, UINT32 uiClientChallengeResponse
 
 >**Additional Information:** uiClientChallengeResponse parameter is duplicated by the official client at the end, while other client implementations don't do this (they don't send it at all so it's 0).
 
-## NPCJoin - 54
-> **Parameters:** UINT32 dVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse
+## NPCJoin - ID: 54
+> **Parameters:** UINT32 iVersion, UINT8 byteMod, UINT8 byteNicknameLen, char[] NickName, UINT32 uiClientChallengeResponse
 
 >**Additional Information:** this RPC will only get sent by NPCs.
 
-## OnCameraTarget - 168
+## OnCameraTarget - ID: 168
 > **Parameters:** UINT16 ObjectTarget, UINT16 VehicleTarget, UINT16 PlayerTarget, UINT16 ActorTarget
 
 >**Additional Information:** This will be sent when an entity is in view of the camera. Multiple things can be shown at the same time. If something is not in view, the target will be 65535.

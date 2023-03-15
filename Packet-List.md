@@ -42,6 +42,6 @@ It can contain following values in its 32 bits:
 # Outgoing Packets
 
 * ### ID_MARKERS_SYNC - ID: 208
-> **Parameters:** UINT8 Packet_ID, INT32 players_count, UINT16 player_id, bool stream_marker, float X, float Y, float Z
+> **Parameters:** UINT8 Packet_ID, INT32 players_count, UINT16 player_id, bool stream_marker, INT16 X, INT16 Y, INT16 Z
 
 >**Additional Information:** Number of players which are passed in this packet is determined by players_count.

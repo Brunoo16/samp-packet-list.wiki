@@ -9,6 +9,9 @@ This page contains packets which are internal for the raknet layer itself.
 * ### ID_CONNECTED_PONG - ID: 9
 > **Parameters:** UINT8 Packet_ID, UINT32 send_ping_time, UINT32 send_pong_time
 
+* ### ID_REQUEST_STATIC_DATA - ID: 10
+> **Parameters:** UINT8 Packet_ID
+
 * ### ID_CONNECTION_REQUEST - ID: 11
 > **Parameters:** UINT8 Packet_ID, UINT8 pass_length, char[] password
 

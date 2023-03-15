@@ -1,5 +1,5 @@
 # Internal Packets
-This page contains packets which are used by the raknet layer itself.
+This page contains packets which are used by the RakNet layer itself.
 
 # Incoming Packets
 

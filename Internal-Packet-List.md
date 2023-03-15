@@ -21,6 +21,9 @@ This page contains packets which are internal for the raknet layer itself.
 * ### ID_RPC_MAPPING - ID: 17
 > **Parameters:** UINT8 Packet_ID, UINT8 index
 
+* ### ID_DETECT_LOST_CONNECTIONS - ID: 23
+> **Parameters:** UINT8 Packet_ID
+
 * ### ID_NEW_INCOMING_CONNECTION - ID: 30
 > **Parameters:** UINT8 Packet_ID, UINT32 binary_address, UINT16 port
 

@@ -73,3 +73,5 @@
      * [ID_TRAILER_SYNC](https://github.com/Brunoo16/samp-packet-list/wiki/Packet-List#id_trailer_sync---id-210)
      * [ID_PASSENGER_SYNC](https://github.com/Brunoo16/samp-packet-list/wiki/Packet-List#id_passenger_sync---id-211)
      * [ID_SPECTATING_SYNC](https://github.com/Brunoo16/samp-packet-list/wiki/Packet-List#id_spectating_sync---id-212)
+  * [Outgoing Packets](https://github.com/Brunoo16/samp-packet-list/wiki/Packet-List#outgoing-packets)
+     * [ID_MARKERS_SYNC](https://github.com/Brunoo16/samp-packet-list/wiki/Packet-List#id_markers_sync---id-208)

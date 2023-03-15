@@ -3,7 +3,7 @@
 ## Actors
 
 * ### ShowActor - ID: 171
-> **Parameters:** UINT16 wActorID, UINT32 SkinID, float X, float Y, float Z, float Angle, float Health, bool Invulnerable
+> **Parameters:** UINT16 wActorID, UINT32 SkinID, float X, float Y, float Z, float Angle, float Health, UINT8 Invulnerable
 
 * ### HideActor - ID: 172
 > **Parameters:** UINT16 wActorID
@@ -330,7 +330,7 @@
 > **Parameters:** There are no parameters, just send this RPC to the player you wish to force class selection for.
 
 * ### ToggleWidescreen - ID: 111
-> **Parameters:** bool enable
+> **Parameters:** UINT8 enable
 
 * ### SetPlayerWantedLevel - ID: 133
 > **Parameters:** UINT8 bWantedLevel

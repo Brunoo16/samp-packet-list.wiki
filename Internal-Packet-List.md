@@ -15,6 +15,9 @@ This page contains packets which are internal for the raknet layer itself.
 * ### ID_AUTH_KEY - ID: 12
 > **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key
 
+* ### ID_RPC_MAPPING - ID: 17
+> **Parameters:** UINT8 Packet_ID, CSTRING index[256]
+
 * ### ID_NEW_INCOMING_CONNECTION - ID: 30
 > **Parameters:** UINT8 Packet_ID, UINT32 binary_address, UINT16 port
 

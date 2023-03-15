@@ -24,7 +24,7 @@ This page contains packets which are internal for the raknet layer itself
 > **Parameters:** UINT8 Packet_ID
 
 * ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 34
-> **Parameters:** UINT8 Packet_ID, UINT32 binaryAddress, UINT16 port, UINT16 PlayerIndex, UINT32 uiServerChallenge
+> **Parameters:** UINT8 Packet_ID, UINT32 binaryAddress, UINT16 port, UINT16 playerIndex, UINT32 uiServerChallenge
 
 * ### ID_CONNECTION_ATTEMPT_FAILED - ID: 35
 > **Parameters:** UINT8 Packet_ID

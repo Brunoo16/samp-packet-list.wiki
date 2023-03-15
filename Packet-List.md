@@ -38,3 +38,10 @@ It can contain following values in its 32 bits:
 
 * ### ID_SPECTATING_SYNC - ID: 212
 > **Parameters:** UINT8 Packet_ID, UINT16 lrkey, UINT16 udkey, UINT16 keys, float X, float Y, float Z
+
+# Outgoing Packets
+
+* ### ID_MARKERS_SYNC - ID: 208
+> **Parameters:** UINT8 Packet_ID, INT32 players_count, UINT16 player_id, bool stream_marker, float X, float Y, float Z
+
+>**Additional Information:** Number of players which are passed in this packet is determined by players_count.

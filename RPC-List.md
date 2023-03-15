@@ -262,7 +262,7 @@
 * ### PlayAudioStream - ID: 41
 > **Parameters:** UINT8 UrlLength, char[] Url, float x, float y, float z, float radius, UINT8 UsePos
 
->**Additional Information:** UINT8 UsePos must be 1 if you want the sound to play at the position it was set, otherwise send it as 0.
+>**Additional Information:** UsePos must be 1 if you want the sound to play at the position it was set, otherwise send it as 0.
 
 * ### PlayCrimeReport - ID: 112
 > **Parameters:** UINT16 suspectId, UINT32 inVehicle, UINT32 vehicleModel, UINT32 vehicleColor, UINT32 crime, float x, float y, float z

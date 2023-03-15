@@ -3,6 +3,9 @@ This page contains packets which are internal for the raknet layer itself.
 
 # Incoming Packets
 
+* ### ID_INTERNAL_PING - ID: 6
+> **Parameters:** UINT8 Packet_ID, UINT32 send_ping_time
+
 * ### ID_CONNECTED_PONG - ID: 9
 > **Parameters:** UINT8 Packet_ID, UINT32 send_ping_time, UINT32 send_pong_time
 

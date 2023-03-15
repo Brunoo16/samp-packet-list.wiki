@@ -9,6 +9,9 @@ This page contains packets which are internal for the raknet layer itself.
 * ### ID_AUTH_KEY - ID: 12
 > **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key
 
+* ### ID_NEW_INCOMING_CONNECTION - ID: 30
+> **Parameters:** UINT8 Packet_ID, UINT32 binaryAddress, UINT16 port
+
 # Outgoing Packets
 
 * ### ID_NO_FREE_INCOMING_CONNECTIONS - ID: 31

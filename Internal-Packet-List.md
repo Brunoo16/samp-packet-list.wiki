@@ -4,7 +4,7 @@ This page contains packets which are internal for the raknet layer itself
 # Incoming Packets
 
 * ### ID_CONNECTION_REQUEST - ID: 11
-> **Parameters:** UINT8 Packet_ID
+> **Parameters:** UINT8 Packet_ID, UINT8 password_length, char[] password
 
 * ### ID_AUTH_KEY - ID: 12
 > **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key

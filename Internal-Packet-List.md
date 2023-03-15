@@ -3,6 +3,9 @@ This page contains packets which are internal for the raknet layer itself.
 
 # Incoming Packets
 
+* ### ID_CONNECTED_PONG - ID: 9
+> **Parameters:** UINT8 Packet_ID, INT64 send_ping_time, INT64 send_pong_time
+
 * ### ID_CONNECTION_REQUEST - ID: 11
 > **Parameters:** UINT8 Packet_ID, UINT8 pass_length, char[] password
 
@@ -10,7 +13,7 @@ This page contains packets which are internal for the raknet layer itself.
 > **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key
 
 * ### ID_NEW_INCOMING_CONNECTION - ID: 30
-> **Parameters:** UINT8 Packet_ID, UINT32 binaryAddress, UINT16 port
+> **Parameters:** UINT8 Packet_ID, UINT32 binary_address, UINT16 port
 
 # Outgoing Packets
 
@@ -24,7 +27,7 @@ This page contains packets which are internal for the raknet layer itself.
 > **Parameters:** UINT8 Packet_ID
 
 * ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 34
-> **Parameters:** UINT8 Packet_ID, UINT32 binaryAddress, UINT16 port, UINT16 playerIndex, UINT32 uiServerChallenge
+> **Parameters:** UINT8 Packet_ID, UINT32 binary_address, UINT16 port, UINT16 player_index, UINT32 server_challenge
 
 * ### ID_CONNECTION_ATTEMPT_FAILED - ID: 35
 > **Parameters:** UINT8 Packet_ID

@@ -52,3 +52,6 @@ This page contains packets which are used by the RakNet layer itself.
 
 * ### ID_MODIFIED_PACKET - ID: 38
 > **Parameters:** UINT8 Packet_ID
+
+* ### ID_RECEIVED_STATIC_DATA - ID: 41
+> **Parameters:** UINT8 Packet_ID

@@ -13,7 +13,7 @@ This page contains packets which are used by the RakNet layer itself.
 > **Parameters:** UINT8 Packet_ID
 
 * ### ID_CONNECTION_REQUEST - ID: 11
-> **Parameters:** UINT8 Packet_ID, UINT8 pass_length, char[] password
+> **Parameters:** UINT8 Packet_ID, char[] password
 
 * ### ID_AUTH_KEY - ID: 12
 > **Parameters:** UINT8 Packet_ID, UINT8 key_length, char[] key

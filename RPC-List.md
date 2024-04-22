@@ -464,7 +464,7 @@
 * ### Create3DTextLabel - ID: 36
 > **Parameters:** UINT16 wLabelID, UINT32 color, float x, float y, float z, float DrawDistance, UINT8 testLOS, UINT16 attachedPlayer, UINT16 attachedVehicle, CSTRING text[4096]
 
-* ### Update3DTextLabel - ID: 58
+* ### Delete3DTextLabel - ID: 58
 > **Parameters:** UINT16 wLabelID
 
 ## World Time

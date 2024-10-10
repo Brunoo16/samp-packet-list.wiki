@@ -159,6 +159,11 @@
 * ### SetPlayerFacingAngle - ID: 19
 > **Parameters:** float angle
 
+* ### ConnectionRejected - ID: 130
+> **Parameters:** UINT8 reason
+
+>**Additional Information:** reasons: 1 = Bad version, 2 = Bad nickname, 3 = Bad mod, 4 = Bad playerid.
+
 * ### ServerJoin - ID: 137
 > **Parameters:** UINT16 wPlayerID, UINT32 dColor, UINT8 isNPC, UINT8 PlayerNameLength, char[] PlayerName
 

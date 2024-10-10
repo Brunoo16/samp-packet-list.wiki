@@ -159,11 +159,6 @@
 * ### SetPlayerFacingAngle - ID: 19
 > **Parameters:** float angle
 
-* ### ConnectionRejected - ID: 130
-> **Parameters:** UINT8 reason
-
->**Additional Information:** reasons: 1 = Bad version, 2 = Bad nickname, 3 = Bad mod, 4 = Bad playerid.
-
 * ### ServerJoin - ID: 137
 > **Parameters:** UINT16 wPlayerID, UINT32 dColor, UINT8 isNPC, UINT8 PlayerNameLength, char[] PlayerName
 
@@ -178,6 +173,11 @@
 > **Parameters:** bool bZoneNames, bool bUseCJWalk, bool bAllowWeapons, bool bLimitGlobalChatRadius, float fGlobalChatRadius, bool bStuntBonus, float fNameTagDistance, bool bDisableEnterExits, bool bNameTagLOS, bool bManualVehEngineAndLights, UINT32 dSpawnsAvailable, UINT16 wPlayerID, bool bShowNameTags, UINT32 dShowPlayerMarkers, UINT8 bWorldTime, UINT8 bWeather, float fGravity, bool bLanMode, UINT32 dDeathDropMoney, bool bInstagib, UINT32 dOnfootRate, UINT32 dInCarRate, UINT32 dWeaponRate, UINT32 dMultiplier, UINT32 dLagCompMode, UINT8 length, char[] HostName, UINT8 bVehicleModels, UINT32 dVehicleFriendlyFire
 
 >**Additional Information:** bVehicleModels is an array of used vehicle models with size 212 (0 to 211).
+
+* ### ConnectionRejected - ID: 130
+> **Parameters:** UINT8 reason
+
+>**Additional Information:** reasons: 1 = Bad version, 2 = Bad nickname, 3 = Bad mod, 4 = Bad playerid.
 
 * ### UpdateScoresAndPings - ID: 155
 > **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping

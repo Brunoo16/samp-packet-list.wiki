@@ -156,9 +156,6 @@
 
 ## Player
 
-* ### SetPlayerFacingAngle - ID: 19
-> **Parameters:** float angle
-
 * ### ServerJoin - ID: 137
 > **Parameters:** UINT16 wPlayerID, UINT32 dColor, UINT8 isNPC, UINT8 PlayerNameLength, char[] PlayerName
 
@@ -209,6 +206,9 @@
 
 * ### SetPlayerPosFindZ - ID: 13
 > **Parameters:** float x, float y, float z
+
+* ### SetPlayerFacingAngle - ID: 19
+> **Parameters:** float angle
 
 * ### SetPlayerSkillLevel - ID: 34
 > **Parameters:** UINT16 wPlayerID, UINT32 dSkillID, UINT16 wLevel

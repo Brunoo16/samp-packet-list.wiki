@@ -122,7 +122,7 @@
 > **Additional Information:** Incognito's Streamer plugin uses this RPC, too. This RPC has multiple usages, you have to check for MaterialType to see if it's SetPlayerObjectMaterial or SetPlayerObjectMaterialText.
 
 * ### AttachObjectToPlayer - ID: 75
-> **Parameters:** UINT16 wObjectID, UINT16 wPlayerID, float x, float y, float z, float Rotx, float Roty, float Rotz
+> **Parameters:** UINT16 wObjectID, UINT16 wPlayerID, float x, float y, float z, float rotx, float roty, float rotz
 
 * ### AttachCameraToObject - ID: 81
 > **Parameters:** UINT16 wObjectID
@@ -143,7 +143,7 @@
 > **Parameters:** UINT16 wObjectID, float x, float y, float z
 
 * ### SetObjectRotation - ID: 46
-> **Parameters:** UINT16 wObjectID, float rotX, float rotY, float rotZ
+> **Parameters:** UINT16 wObjectID, float rotx, float roty, float rotz
 
 * ### DestroyObject - ID: 47
 > **Parameters:** UINT16 wObjectID
@@ -572,7 +572,7 @@
 > **Parameters:** UINT32 response, UINT32 index, UINT32 model, UINT32 bone, float offsetX, float offsetY, float offsetZ, float rotX, float rotY, float rotZ, float scaleX, float scaleY, float scaleZ, UINT32 color1, UINT32 color2
 
 ## EditObject - ID: 117 
-> **Parameters:** bool PlayerObject, UINT16 objectid, UINT32 response, float posX, float posY, float posZ, float rotX, float rotY, float rotZ
+> **Parameters:** bool PlayerObject, UINT16 objectid, UINT32 response, float pX, float pY, float pZ, float rX, float rY, float rZ
 
 > **Additional Information:** if PlayerObject is true, it means the object edited is a player object, otherwise it would be false.
 

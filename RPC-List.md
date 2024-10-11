@@ -182,7 +182,7 @@
 * ### ConnectionRejected - ID: 130
 > **Parameters:** UINT8 reason
 
-> **Additional Information:** reasons: 1 = Incorrect Version, 2 = Unacceptable NickName, 3 = Bad mod version, 4 = Unable to allocate a player slot.
+> **Additional Information:** This RPC closes connection for a player showing him "CONNECTION REJECTED" message. Values for reason: 1 = Incorrect Version, 2 = Unacceptable NickName, 3 = Bad mod version, 4 = Unable to allocate a player slot.
 
 * ### UpdateScoresAndPings - ID: 155
 > **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping

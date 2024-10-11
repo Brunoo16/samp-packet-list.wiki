@@ -89,10 +89,10 @@
 ## Menus
 
 * ### InitMenu - ID: 76
-> **Parameters:** UINT8 MenuID, UINT8 bColumns, UINT8 TitleLength, char[] Title, float PosX, float PosY, float Col1Width, float Col2Width, UINT8 MenuEnabled, UINT8 RowEnabled, UINT8 Col1HeaderLength, char[] Col1Header, UINT8 Col1Count, UINT8 Col1ItemsLength, char[] Col1Items, UINT8 Col2HeaderLength, char[] Col2Header, UINT8 Col2Count, UINT8 Col2ItemsLength, char[] Col2Items
+> **Parameters:** UINT8 MenuID, UINT8 bColumns, UINT8 TitleLength, char[] Title, float PosX, float PosY, float Col1Width, float Col2Width, UINT8 bMenuEnabled, UINT8 bRowEnabled, UINT8 Col1HeaderLength, char[] Col1Header, UINT8 Col1Count, UINT8 Col1ItemsLength, char[] Col1Items, UINT8 Col2HeaderLength, char[] Col2Header, UINT8 Col2Count, UINT8 Col2ItemsLength, char[] Col2Items
 
 > **Additional Information:**
-> * RowEnabled is an array of enabled rows with size 12 (0 to 11).
+> * bRowEnabled is an array of enabled rows with size 12 (0 to 11).
 > * Col1Items is an array of items text with size Col1Count. Col2Items is an array of items text with size Col2Count.
 > * If bColumns is false, it means that Col2Width, Col2Header, Col2Count and Col2Items should be skipped.
 

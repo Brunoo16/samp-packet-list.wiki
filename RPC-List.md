@@ -93,8 +93,7 @@
 
 > **Additional Information:**
 > * RowEnabled is an array of enabled rows with size 12 (0 to 11).
-> * Items1 is an array of items text with size Col1Count.
-> * Items2 is an array of items text with size Col2Count.
+> * Items1 is an array of items text with size Col1Count. Items2 is an array of items text with size Col2Count.
 > * If Columns is false, it means that Col2Width, Header2, Col2Count and Items2 should be skipped.
 
 * ### ShowMenu - ID: 77

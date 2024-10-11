@@ -566,13 +566,13 @@
 > **Parameters:** INT32 iPickupID
 
 ## SelectObject - ID: 27
-> **Parameters:** UINT32 selectType, UINT16 objectid, UINT32 model, float positionX, float positionY, float positionZ
+> **Parameters:** UINT32 selectType, UINT16 objectid, UINT32 model, float posX, float posY, float posZ
 
 ## EditAttachedObject - ID: 116 
-> **Parameters:** UINT32 response, UINT32 index, UINT32 model, UINT32 bone, float offsetX, float offsetY, float offsetZ, float rotationX, float rotationY, float rotationZ, float scaleX, float scaleY, float scaleZ, UINT32 color1, UINT32 color2
+> **Parameters:** UINT32 response, UINT32 index, UINT32 model, UINT32 bone, float offsetX, float offsetY, float offsetZ, float rotX, float rotY, float rotZ, float scaleX, float scaleY, float scaleZ, UINT32 color1, UINT32 color2
 
 ## EditObject - ID: 117 
-> **Parameters:** bool PlayerObject, UINT16 objectid, UINT32 response, float positionX, float positionY, float positionZ, float rotationX, float rotationY, float rotationZ
+> **Parameters:** bool PlayerObject, UINT16 objectid, UINT32 response, float posX, float posY, float posZ, float rotX, float rotY, float rotZ
 
 > **Additional Information:** if PlayerObject is true, it means the object edited is a player object, otherwise it would be false.
 

@@ -182,7 +182,7 @@
 * ### ConnectionRejected - ID: 130
 > **Parameters:** UINT8 reason
 
-> **Additional Information:** reasons: 1 = Bad version, 2 = Bad nickname, 3 = Bad mod, 4 = Bad playerid.
+> **Additional Information:** reasons: 1 = Incorrect version, 2 = Unacceptable nickname, 3 = Bad mod version, 4 = Unable to allocate a player slot.
 
 * ### UpdateScoresAndPings - ID: 155
 > **Parameters:** UINT16 wPlayerID, INT32 score, UINT32 ping

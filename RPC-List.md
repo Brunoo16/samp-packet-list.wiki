@@ -89,12 +89,12 @@
 ## Menus
 
 * ### InitMenu - ID: 76
-> **Parameters:** UINT8 MenuID, UINT8 Columns, UINT8 TitleLength, char[] Title, float PosX, float PosY, float Col1Width, float Col2Width, UINT8 MenuEnabled, UINT8 RowEnabled, UINT8 Header1Length, char[] Header1, UINT8 Col1Count, UINT8 Items1Length, char[] Items1, UINT8 Header2Length, char[] Header2, UINT8 Col2Count, UINT8 Items2Length, char[] Items2
+> **Parameters:** UINT8 MenuID, UINT8 Columns, UINT8 TitleLength, char[] Title, float PosX, float PosY, float Col1Width, float Col2Width, UINT8 MenuEnabled, UINT8 RowEnabled, UINT8 Header1Length, char[] Header1, UINT8 Col1Count, UINT8 Col1ItemsLength, char[] Col1Items, UINT8 Header2Length, char[] Header2, UINT8 Col2Count, UINT8 Col2ItemsLength, char[] Col2Items
 
 > **Additional Information:**
 > * RowEnabled is an array of enabled rows with size 12 (0 to 11).
-> * Items1 is an array of items text with size Col1Count. Items2 is an array of items text with size Col2Count.
-> * If Columns is false, it means that Col2Width, Header2, Col2Count and Items2 should be skipped.
+> * Col1Items is an array of items text with size Col1Count. Col2Items is an array of items text with size Col2Count.
+> * If Columns is false, it means that Col2Width, Header2, Col2Count and Col2Items should be skipped.
 
 * ### ShowMenu - ID: 77
 > **Parameters:** UINT8 MenuID

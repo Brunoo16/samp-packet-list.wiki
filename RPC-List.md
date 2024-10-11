@@ -89,7 +89,7 @@
 ## Menus
 
 * ### InitMenu - ID: 76
-> **Parameters:** UINT8 MenuID, UINT8 bColumns, UINT8 TitleLength, char[] Title, float PosX, float PosY, float Col1Width, float Col2Width, UINT8 bMenuEnabled, UINT8 bRowEnabled, UINT8 Col1HeaderLength, char[] Col1Header, UINT8 Col1Count, UINT8 Col1ItemsLength, char[] Col1Items, UINT8 Col2HeaderLength, char[] Col2Header, UINT8 Col2Count, UINT8 Col2ItemsLength, char[] Col2Items
+> **Parameters:** UINT8 MenuID, UINT8 bColumns, UINT32 TitleLength, char[] Title, float PosX, float PosY, float Col1Width, float Col2Width, UINT8 bMenuEnabled, UINT8 bRowEnabled, UINT32 Col1HeaderLength, char[] Col1Header, UINT8 Col1Count, UINT32 Col1ItemsLength, char[] Col1Items, UINT32 Col2HeaderLength, char[] Col2Header, UINT8 Col2Count, UINT32 Col2ItemsLength, char[] Col2Items
 
 > **Additional Information:**
 > * bRowEnabled is an array of interactive rows with size 12 (0 to 11).

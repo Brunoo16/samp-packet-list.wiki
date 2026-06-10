@@ -5,8 +5,8 @@
 
 >**Additional Information:** train_speed has different data depending on vehicle model.  
 It can contain following values in its 32 bits:
->- FLOAT train speed for trains
->- FLOAT bike incline for bikes
+>- float train speed for trains
+>- float bike incline for bikes
 >- UINT16 + UINT16 Hydra thrust angle
 
 * ### ID_RCON_COMMAND - ID: 201

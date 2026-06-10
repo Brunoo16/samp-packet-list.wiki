@@ -31,7 +31,7 @@ It can contain following values in its 32 bits:
 > **Parameters:** UINT8 Packet_ID, UINT16 vehicle_id, UINT8 seat_id, float roll_x, float roll_y, float roll_z, float direction_x, float direction_y, float direction_z, float X, float Y, float Z,  float angular_velocity_x, float angular_velocity_y, float angular_velocity_z, float vehicle_health
 
 * ### ID_TRAILER_SYNC - ID: 210
-> **Parameters:** UINT8 Packet_ID, UINT16 trailer_id, float X, float Y, float Z, float quat_x, float quat_y, float quat_z, float velocity_x, float velocity_y, float velocity_z, float angular_velocity_x, float angular_velocity_y, float angular_velocity_z
+> **Parameters:** UINT8 Packet_ID, UINT16 trailer_id, float X, float Y, float Z, float quat_w, float quat_x, float quat_y, float quat_z, float velocity_x, float velocity_y, float velocity_z, float angular_velocity_x, float angular_velocity_y, float angular_velocity_z
 
 * ### ID_PASSENGER_SYNC - ID: 211
 > **Parameters:** UINT8 Packet_ID, UINT16 vehicle_id, 2_BITS drive_by, 6_BITS seat_id, 2_BITS additional_key, 6_BITS weapon_id, UINT8 health, UINT8 armour, UINT16 lrkey, UINT16 udkey, UINT16 keys, float X, float Y, float Z

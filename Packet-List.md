@@ -22,13 +22,13 @@ It can contain following values in its 32 bits:
 > **Parameters:** UINT8 Packet_ID, INT32 money, INT32 drunk_level
 
 * ### ID_BULLET_SYNC - ID: 206
-> **Parameters:** UINT8 Packet_ID, UINT8 hit_type, UINT16 hit_id, float origin_x, float origin_y, float origin_z, float hit_pos_x, float  hit_pos_y, float hit_pos_z, float offset_x, float offset_y, float offset_z, UINT8 weapon_id
+> **Parameters:** UINT8 Packet_ID, UINT8 hit_type, UINT16 hit_id, float origin_x, float origin_y, float origin_z, float hit_pos_x, float hit_pos_y, float hit_pos_z, float offset_x, float offset_y, float offset_z, UINT8 weapon_id
 
 * ### ID_ONFOOT_SYNC - ID: 207
 > **Parameters:** UINT8 Packet_ID, UINT16 lrKey, UINT16 udKey, UINT16 keys, float X, float Y, float Z, float quat_w, float quat_x, float quat_y, float quat_z, UINT8 health, UINT8 armour, 2_BITS additional_key, 6_BITS weapon_id, UINT8 special_action, float velocity_x, float velocity_y, float velocity_z, float surfing_offsets_x, float surfing_offsets_y, float surfing_offsets_z, UINT16 surfing_vehicle_id, INT16 animation_id, INT16 animation_flags
 
 * ### ID_UNOCCUPIED_SYNC - ID: 209
-> **Parameters:** UINT8 Packet_ID, UINT16 vehicle_id, UINT8 seat_id, float roll_x, float roll_y, float roll_z, float direction_x, float direction_y, float direction_z, float X, float Y, float Z,  float angular_velocity_x, float angular_velocity_y, float angular_velocity_z, float vehicle_health
+> **Parameters:** UINT8 Packet_ID, UINT16 vehicle_id, UINT8 seat_id, float roll_x, float roll_y, float roll_z, float direction_x, float direction_y, float direction_z, float X, float Y, float Z, float angular_velocity_x, float angular_velocity_y, float angular_velocity_z, float vehicle_health
 
 * ### ID_TRAILER_SYNC - ID: 210
 > **Parameters:** UINT8 Packet_ID, UINT16 trailer_id, float X, float Y, float Z, float quat_w, float quat_x, float quat_y, float quat_z, float velocity_x, float velocity_y, float velocity_z, float angular_velocity_x, float angular_velocity_y, float angular_velocity_z

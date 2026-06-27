@@ -362,7 +362,7 @@
 * ### RequestClass - ID: 128
 > **Parameters:** UINT8 bRequestResponse, UINT8 byteTeam, UINT32 dSkin, UINT8 unused, float X, float Y, float Z, float fRotation, UINT32 dSpawnWeapons1, UINT32 dSpawnWeapons2, UINT32 dSpawnWeapons3, UINT32 dSpawnWeaponsAmmo1, UINT32 dSpawnWeaponsAmmo2, UINT32 dSpawnWeaponsAmmo3
 
-> **Additional Information:** if bRequestResponse is 0, it means the ClassID recieved was invalid (not selectable), and the rest of the Bitstream is empty. Otherwise, the data after bRequestResponse is identical to the one of SetSpawnInfo.
+> **Additional Information:** if bRequestResponse is 0, it means the ClassID received was invalid (not selectable), and the rest of the Bitstream is empty. Otherwise, the data after bRequestResponse is identical to the one of SetSpawnInfo.
 
 * ### RequestSpawn - ID: 129
 > **Parameters:** UINT8 bRequestResponse

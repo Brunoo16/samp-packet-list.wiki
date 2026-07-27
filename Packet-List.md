@@ -47,3 +47,14 @@ It can contain following values in its 32 bits:
 >**Additional Information:**
 > - Number of players which are passed in this packet is determined by players_count.
 > - X, Y and Z are only passed if stream_marker is true.
+
+## Additional key encoding
+
+Applies to `ID_DRIVER_SYNC`, `ID_ONFOOT_SYNC`, `ID_PASSENGER_SYNC`.  
+Those sync packets contain a field called `2_BITS additional_key`. This is a 2-bit selector, not a bitmask.
+
+When reconstructing the full key mask, use:
+```C
+full_keys = keys | (additional_key == 3 ? 0x40000 : additional_key << 16);
+```
+Raw value `3` maps to `0x40000`, not `0x30000`

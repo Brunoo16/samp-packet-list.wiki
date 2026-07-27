@@ -367,7 +367,9 @@
 * ### RequestSpawn - ID: 129
 > **Parameters:** UINT8 bRequestResponse
 
-> **Additional Information:** if bRequestResponse is 0, it means the spawn request was declined. Using native `SpawnPlayer` will send this RPC with bRequestResponse value 2
+> **Additional Information:**
+> * If bRequestResponse is 0, it means the spawn request was declined.
+> * Using native `SpawnPlayer` will send this RPC with bRequestResponse value 2.
 
 
 ## Spectate

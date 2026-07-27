@@ -48,6 +48,8 @@ It can contain following values in its 32 bits:
 > - Number of players which are passed in this packet is determined by players_count.
 > - X, Y and Z are only passed if stream_marker is true.
 
+***
+
 ## Additional key encoding
 
 Applies to `ID_DRIVER_SYNC`, `ID_ONFOOT_SYNC`, `ID_PASSENGER_SYNC`.  

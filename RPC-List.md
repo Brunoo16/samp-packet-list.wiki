@@ -112,7 +112,7 @@
 * ### CreateObject - ID: 44
 > **Parameters:** UINT16 wObjectID, UINT32 ModelID, float x, float y, float z, float rotx, float roty, float rotz, float DrawDistance, UINT8 NoCameraCol, UINT16 attachedVehicle, UINT16 attachedObject, float AttachOffsetX, float AttachOffsetY, float AttachOffsetZ, float AttachRotX, float AttachRotY, float AttachRotZ, UINT8 SyncRotation
 
-> **Additional Information:** This RPC has multiple usages, such as determining if the object is attached to a vehicle or object. If you don't want this object to be attached to an object or vehicle, just make sure the parameters "attachedVehicle" or "attachedObject" have the value -1.
+> **Additional Information:** This RPC has multiple usages, such as determining if the object is attached to a vehicle or object. If you don't want this object to be attached to a vehicle or object, just make sure the parameters "attachedVehicle" or "attachedObject" have the value -1.
 
 * ### SetPlayerObjectMaterial(Text) - ID: 84
 > **Parameters For Material:** UINT16 wObjectID, UINT8 MaterialType, UINT8 MaterialID, UINT16 ModelID, UINT8 libraryNameLength, char[] libraryName, UINT8 textureNameLength, char[] textureName, UINT32 color

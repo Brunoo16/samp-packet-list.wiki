@@ -29,6 +29,9 @@ This page contains packets which are used by the RakNet layer itself.
 
 # Outgoing Packets
 
+* ### ID_CONNECTION_ATTEMPT_FAILED - ID: 29
+> **Parameters:** UINT8 Packet_ID
+
 * ### ID_NO_FREE_INCOMING_CONNECTIONS - ID: 31
 > **Parameters:** UINT8 Packet_ID
 
@@ -40,9 +43,6 @@ This page contains packets which are used by the RakNet layer itself.
 
 * ### ID_CONNECTION_REQUEST_ACCEPTED - ID: 34
 > **Parameters:** UINT8 Packet_ID, UINT32 binary_address, UINT16 port, UINT16 player_index, UINT32 server_challenge
-
-* ### ID_CONNECTION_ATTEMPT_FAILED - ID: 35
-> **Parameters:** UINT8 Packet_ID
 
 * ### ID_CONNECTION_BANNED - ID: 36
 > **Parameters:** UINT8 Packet_ID
